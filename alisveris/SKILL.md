@@ -66,13 +66,13 @@ Tablo yalnız fiyatın değiştiği günleri gösterir. Tabloda satırı olmayan
 - **Hedef fiyat:** "bekle" dediysen kullanıcıya Akakçe'de o ürüne hedef fiyatla fiyat alarmı kurmasını söyle (fiyat düşünce haber verir; üye girişi gerekebilir). Düğmenin adını uydurma.
 
 ## 6. Karar kartı
-Sonucu her seferinde bu kısa kartla ver. Karttan sonra en çok 3 kısa cümle: kararın gerekçesi rakamlarla, varsa şişirme izi (yükseliş öncesi > tepe > indirimli fiyat). Kullanıcı ayrıntı isterse tabloyu satır satır anlat:
+İndirim testi satırını her kartta doldur: ürün şu an indirimde değilse son 3 aydaki indirim dönemini test et, arada tepe yoksa o kısmı atla, son 3 ayda indirim yoksa "son 3 ayda indirim yok" yaz; hüküm "Şişirilmiş görünüyor" ise Dikkat satırına da yaz. Sonucu her seferinde bu kısa kartla ver. Karttan sonra en çok 3 kısa cümle: kararın gerekçesi rakamlarla, varsa şişirme izi (yükseliş öncesi > tepe > indirimli fiyat). Kullanıcı ayrıntı isterse tabloyu satır satır anlat:
 
 ```
 KARAR: <Gerçek indirim, al / Bekle, hedef <fiyat> TL / Şişirilmiş indirim, alma>
 Şu an: <fiyat> TL (<satıcı>, <kargo>) · <tarih>
 Son 6 ayın dibi: <fiyat> TL · <tarih>
-İndirimden önce: <fiyat> TL (<tarih aralığı>)
+İndirim testi: <indirimden 8 hafta önceki fiyat> TL (<tarih>) > <aradaki tepe> TL (<tarih>) > <indirimli fiyat> TL (<tarih>) · <Gerçek indirim / Dip değil / Şişirilmiş görünüyor>
 Kupon/kampanya: <kod ya da "bulamadım"> (sepette dene)
 Dikkat: <güven işareti ya da "yok">
 Kaynak: <ürün sayfası linki>
