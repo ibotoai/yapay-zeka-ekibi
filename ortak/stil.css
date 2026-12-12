@@ -1,0 +1,85 @@
+@font-face { font-family: "Gloock"; src: url("gloock.ttf") format("truetype"); font-display: swap; }
+
+:root {
+  --zemin: #1F1C19;
+  --yuzey: #2A2622;
+  --cizgi: #3B3530;
+  --yazi: #EFE8DA;
+  --soluk: #B5AA9A;
+  --turuncu: #FC7428;
+  --turuncu-koyu: #DE5C1C;
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  background: var(--zemin);
+  color: var(--yazi);
+  font: 18px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+main { max-width: 34rem; margin: 0 auto; padding: 1.75rem 1.25rem 3rem; }
+
+.ust { display: flex; align-items: center; gap: .85rem; }
+.yuz { border-radius: 50%; flex: none; }
+.seri { margin: 0; font-weight: 700; color: var(--turuncu); font-size: 1rem; }
+.seri-alt { margin: 0; color: var(--soluk); font-size: .95rem; }
+
+h1 {
+  font-family: "Gloock", Georgia, serif;
+  font-weight: 400;
+  font-size: 2.6rem;
+  line-height: 1.2;
+  margin: 1.6rem 0 .6rem;
+  color: #FBF8F2;
+}
+.ozet { margin: 0 0 1.6rem; font-size: 1.15rem; }
+
+.dugme {
+  display: block; width: 100%;
+  padding: 1.05rem 1rem;
+  border: 0; border-radius: 12px;
+  background: var(--turuncu); color: var(--zemin);
+  font-family: inherit; font-weight: 700; font-size: 1.25rem; line-height: 1.2;
+  cursor: pointer;
+}
+.dugme:active { background: var(--turuncu-koyu); }
+.dugme.oldu { background: var(--yazi); }
+.dugme.ikincil { margin-top: .75rem; font-size: 1.05rem; padding: .8rem; }
+.durum { min-height: 1.55em; margin: .6rem 0 1.4rem; color: var(--soluk); font-size: 1rem; }
+
+.adimlar { margin: 0 0 1.8rem; padding-left: 1.4rem; }
+.adimlar li { margin-bottom: .7rem; padding-left: .2rem; }
+.adimlar li::marker { color: var(--turuncu); font-weight: 700; }
+.araclar { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .5rem; }
+.araclar a {
+  color: var(--yazi); text-decoration: none;
+  border: 1px solid var(--cizgi); border-radius: 10px;
+  padding: .45rem .85rem; background: var(--yuzey);
+}
+
+details { border-top: 1px solid var(--cizgi); padding: .9rem 0; }
+details:last-of-type { border-bottom: 1px solid var(--cizgi); }
+summary { cursor: pointer; font-weight: 600; }
+details p { margin: .8rem 0 .5rem; }
+textarea {
+  width: 100%; margin-top: .8rem;
+  background: var(--yuzey); color: var(--yazi);
+  border: 1px solid var(--cizgi); border-radius: 10px;
+  padding: .75rem; font: .95rem/1.5 ui-monospace, Consolas, monospace;
+  resize: vertical;
+}
+
+.ekip { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--cizgi); }
+.ekip a {
+  display: grid; grid-template-columns: 4.2rem 1fr; gap: .1rem .6rem;
+  padding: 1rem 0; border-bottom: 1px solid var(--cizgi);
+  color: var(--yazi); text-decoration: none;
+}
+.ekip .gun { grid-row: span 2; color: var(--turuncu); font-weight: 700; }
+.ekip .ad { font-weight: 700; font-size: 1.15rem; }
+.ekip .oz { color: var(--soluk); font-size: 1rem; }
+
+footer { margin-top: 2.2rem; color: var(--soluk); font-size: .95rem; }
+footer a { color: var(--yazi); }
+.not { font-size: .9rem; }

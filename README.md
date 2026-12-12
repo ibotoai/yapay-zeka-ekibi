@@ -1,15 +1,17 @@
 # yapay-zeka-ekibi
-30 günde kendi yapay zeka ekibini kur: her gün bir ajan (Claude, ChatGPT, Codex, Antigravity)
+30 günde kendi yapay zeka ekibini kur: her gün bir ajan (ChatGPT, Gemini, Claude, Codex, Antigravity)
+
+Ajanların sayfası: https://ibotoai.github.io/yapay-zeka-ekibi/
 
 ## Ekip
-| Gün | Ajan | Klasör |
-|---|---|---|
-| 1 | İş Bulma Ajanı | [is-bulma](is-bulma) |
-| 2 | Alışveriş Ajanı | [alisveris](alisveris) |
+| Gün | Ajan | Sayfa | Klasör |
+|---|---|---|---|
+| 1 | İş Bulma Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/is-bulma/) | [is-bulma](is-bulma) |
+| 2 | Alışveriş Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/alisveris/) | [alisveris](alisveris) |
 
 ## Nasıl kurulur
-Kullandığın yapay zekaya şunu yapıştır (Gün 1 örneği):
+Ajanın sayfasını aç, "Ajanı kopyala"ya bas, ChatGPT, Gemini ya da Claude'da yeni sohbete yapıştır.
+
+Claude Code, Codex ya da Antigravity kullanıyorsan şunu yapıştır, ajan kendini kurar (Gün 1 örneği):
 
 > Şu linkteki İş Bulma Ajanını kur ve başlat: https://raw.githubusercontent.com/ibotoai/yapay-zeka-ekibi/main/is-bulma/KUR.md
-
-Link açılmazsa ya da Gemini kullanıyorsan klasördeki `sohbet.txt` yazısının tamamını kopyalayıp sohbete yapıştır.
