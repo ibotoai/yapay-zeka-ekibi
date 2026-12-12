@@ -5,6 +5,7 @@
 | Gün | Ajan | Klasör |
 |---|---|---|
 | 1 | İş Bulma Ajanı | [is-bulma](is-bulma) |
+| 2 | Alışveriş Ajanı | [alisveris](alisveris) |
 
 ## Nasıl kurulur
 Kullandığın yapay zekaya şunu yapıştır (Gün 1 örneği):
