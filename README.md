@@ -8,6 +8,8 @@ Ajanların sayfası: https://ibotoai.github.io/yapay-zeka-ekibi/
 |---|---|---|---|
 | 1 | İş Bulma Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/is-bulma/) | [is-bulma](is-bulma) |
 | 2 | Alışveriş Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/alisveris/) | [alisveris](alisveris) |
+| 3 | İnsanlaştırıcı Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/insanlastirici/) | [insanlastirici](insanlastirici) |
+| 4 | Bütçe Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/butce/) | [butce](butce) |
 
 ## Nasıl kurulur
 Ajanın sayfasını aç, "Ajanı kopyala"ya bas, ChatGPT, Gemini ya da Claude'da yeni sohbete yapıştır.
