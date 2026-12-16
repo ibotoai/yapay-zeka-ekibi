@@ -147,7 +147,8 @@ function kopyala(alan, dugme, durum, tamam) {
 document.getElementById('kopyala').onclick = function () {
   kopyala(document.getElementById('metin'), this, document.getElementById('durum'), 'Kopyalandı');
 };
-document.getElementById('kurkopyala').onclick = function () {
+var kurDugme = document.getElementById('kurkopyala');
+if (kurDugme) kurDugme.onclick = function () {
   kopyala(document.getElementById('kur'), this, null, 'Kopyalandı');
 };
 </script>
