@@ -13,6 +13,7 @@ Ajanların sayfası: https://ibotoai.github.io/yapay-zeka-ekibi/
 | 5 | Fotoğraf Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/fotograf/) | [fotograf](fotograf) |
 | 6 | Sertifika Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/sertifika/) | [sertifika](sertifika) |
 | 7 | Oyun Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/oyun/) | [oyun](oyun) |
+| 8 | Reels Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/reels/) | [reels](reels) |
 
 ## Nasıl kurulur
 Ajanın sayfasını aç, "Ajanı kopyala"ya bas, ChatGPT, Gemini ya da Claude'da yeni sohbete yapıştır.
