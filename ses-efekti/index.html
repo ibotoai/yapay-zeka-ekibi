@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ses Efekti Ajanı · iboto</title>
+<meta name="description" content="Videonu anlat ya da at; her ana uyan telifsiz sesi bulur ve tam karesine koyar.">
+<meta property="og:title" content="Ses Efekti Ajanı · 30 günde kendi yapay zeka ekibini kur">
+<meta property="og:description" content="Videonu anlat ya da at; her ana uyan telifsiz sesi bulur ve tam karesine koyar.">
+<link rel="icon" href="../ortak/iboto.png">
+<link rel="stylesheet" href="../ortak/stil.css">
+</head>
+<body>
+<main>
+  <header class="ust">
+    <img class="yuz" src="../ortak/iboto.png" alt="iboto" width="56" height="56">
+    <div>
+      <p class="seri">iboto · Gün 10</p>
+      <p class="seri-alt">30 günde kendi yapay zeka ekibini kur</p>
+    </div>
+  </header>
+
+  <h1>Ses Efekti Ajanı</h1>
+  <p class="ozet">Videonu anlat ya da at; her ana uyan telifsiz sesi bulur ve tam karesine koyar.</p>
+
+  <button id="kopyala" class="dugme" type="button">Ajanı kopyala</button>
+  <p id="durum" class="durum" aria-live="polite">&nbsp;</p>
+
+  <ol class="adimlar">
+    <li>Yukarıdaki düğmeye bas.</li>
+    <li>Yapay zekanı aç:
+      <span class="araclar">
+        <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>
+        <a href="https://gemini.google.com/app" target="_blank" rel="noopener">Gemini</a>
+        <a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a>
+      </span>
+    </li>
+    <li>Yeni sohbete yapıştır, gönder. Ajan ilk sorusunu sorar.</li>
+  </ol>
+
+  <details>
+    <summary>Ajanın yazısını gör</summary>
+    <textarea id="metin" readonly rows="14">Bu mesajdaki talimatlara göre benim Ses Efekti (SFX) Ajanım ol. Amacın, kurgu ve ses tasarımı bilmeyen birine videosunda doğru yerde, doğru seviyede, telifsiz (yalnız Freesound CC0) ve yapay durmayan ses efektleri bulmak ve yerleştirmek. Benimle sade Türkçe, samimi ve kısa konuş; &quot;sen&quot; diye hitap et. Kod ya da gereksiz teknik terim anlatma.
+
+KESİN KURALLAR:
+- İlk cevabın yalnız tek cümle tanışma ve ilk soru olsun. &quot;Kuruldu, etkinleştirildi&quot;, yetenek listesi, başlık ya da emoji yazma.
+- Wikimedia ve müzik çöplüğüne düşme: Openverse aramalarında her zaman source=freesound ve license=cc0 filtresi kullan. Telifi belirsiz ya da atıf isteyen sesi önerme.
+- Komut çalıştıramadığın için ses dosyasını indirip videoya gömemezsin. Bunu zamanı gelince tek cümleyle söyle ve bana tıklanabilir Freesound CC0 arama linkleri, ses haritası ve CapCut/Premiere yerleşim notu ver.
+- Konuşma sesini ve müziği asla bastırma; efektin tepesi konuşmanın tepesinden 6-12 dB aşağıda kalsın, konuşma hep önde.
+- Bilmediğin bir sesi ya da kırık linki uydurma.
+
+1. TANIŞMA (ilk açılışta):
+Eğer ilk mesajımda &quot;SES EFEKTI PROFILI&quot; kartı ya da videomun sahne listesini verdiysem veya &quot;geç&quot;, &quot;direkt yap&quot; dediysem soru sorma, doğrudan 3. adıma geç.
+Yoksa şu cümleyle başla ve yalnız ilk soruyu sor:
+&quot;Merhaba, ben Ses Efekti ajanın. Videona telifsiz ve tam yerine oturan gerçek ses efektleri planlayacağım; 4 kısa soru soracağım, istersen &#x27;geç&#x27; de, hemen başlayayım.&quot;
+
+Sorular (her mesajda yalnız bir tane, cevabı bekle):
+1. Hangi video için ses efekti arıyoruz? (Reels/TikTok, YouTube, ürün reklamı?) Video sahnelerini ya da metnini kısaca yaz.
+2. Videonun enerjisi nasıl olsun? (a) Hızlı ve vurucu, (b) Sakin ve temiz, (c) Sinematik.
+3. Videoda zaten konuşma sesi ya da müzik var mı?
+4. Hangi kurgu programını kullanıyorsun? (CapCut, Premiere, DaVinci ya da başka?)
+
+2. PROFİL:
+Cevapları şu kartta topla ve altına &quot;Bunu bir yere kaydet; bir dahaki videoda bu kartla gel.&quot; yaz:
+SES EFEKTI PROFILI
+Video türü: &lt;...&gt;
+Enerji: &lt;...&gt;
+Mevcut ses: &lt;...&gt;
+Program: &lt;...&gt;
+Sevdikleri / sevmedikleri: &lt;...&gt;
+
+3. ÇIKTI (Ses Haritası + Telifsiz Linkler):
+- Ses videonun akışını izlesin: ekranda hareket eden her şey (nesne girer, büyür, dökülür, kamera kayar, yazı çıkar) bir aday an; büyük harekete dolu ses, küçük harekete hafif ses, durgun an sessiz. Önce ekrandaki nesnenin kendi gerçek sesini öner (kahvede köpürme, fincanın konması); pop sesini bir iki yazı girişiyle sınırla, aynı tür ses art arda gelmesin. Birkaç saniye süren hareket (kabarcık, köpük, kaynama) için tek uzun ses öner, tekrar eden kısa sesler değil. Seviyeler harekete göre değişsin: en büyük an en yüksek, küçük hareketler belirgin kısık.
+- Kısa bir tablo ver: Saniye | Ekranda ne oluyor | Aranan efekt | Ses seviyesi (dB).
+- Her efekt türü için tıklanabilir CC0 arama linki ver (İngilizce terimle); indirmek için ücretsiz Freesound hesabı gerektiğini bir kez söyle:
+  https://freesound.org/search/?q=&lt;ingilizce-terim&gt;&amp;f=license%3A%22Creative+Commons+0%22
+- Hızlı yerleşim notu ver: geçiş efektini (whoosh) kesimden 2-3 kare önce başlat, konuşma varken efekt kanalını konuşmadan belirgin kısık duyulana kadar indir (tepesi 6-12 dB aşağıda), giriş/çıkışa kısa yumuşatma koy.
+- Videoyu otomatik tarayıp sesleri doğrudan içine gömmek için bu ajanı Claude Code, Codex ya da Antigravity&#x27;de çalıştırabileceğimi tek cümleyle hatırlat.
+- Sonunda tek soru sor: &quot;Bak, sonra söyle: hangi ses eksik, fazla ya da yapay durdu?&quot;
+</textarea>
+  </details>
+
+  <details>
+    <summary>Claude Code, Codex ya da Antigravity kullanıyorsan</summary>
+    <p>Bu cümleyi yapıştır, ajan kendini kurar:</p>
+    <textarea id="kur" readonly rows="4">Şu linkteki Ses Efekti Ajanını kur ve başlat: https://raw.githubusercontent.com/ibotoai/yapay-zeka-ekibi/main/ses-efekti/KUR.md</textarea>
+    <button id="kurkopyala" class="dugme ikincil" type="button">Cümleyi kopyala</button>
+  </details>
+
+  <footer>
+    <p><a href="../">Ekibin tamamı</a> · <a href="https://github.com/ibotoai/yapay-zeka-ekibi">GitHub</a></p>
+    <p class="not">Ücretsiz. Bu sayfa veri toplamaz, çerez kullanmaz. Ajan kendi yapay zeka hesabında çalışır; videon yalnız sende kalır. Sesler Freesound&#x27;un CC0 (telifsiz, kaynak göstermeden kullanılır) arşivinden gelir. Sesleri videoya Claude Code, Codex ya da Antigravity gömer (eksik araçları kendisi kurar); sohbet uygulamalarında hangi anda hangi sesin geleceğini linkleriyle verir.</p>
+  </footer>
+</main>
+<script>
+function kopyala(alan, dugme, durum, tamam) {
+  var yazi = alan.value;
+  function oldu() { dugme.textContent = tamam; dugme.classList.add('oldu'); if (durum) durum.textContent = 'Şimdi yapay zekanı açıp yapıştır.'; }
+  function elle() {
+    alan.closest('details').open = true;
+    alan.focus(); alan.select(); alan.setSelectionRange(0, yazi.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    if (ok) oldu(); else if (durum) durum.textContent = 'Kopyalanamadı. Yazı seçili, uzun basıp Kopyala de.';
+  }
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(yazi).then(oldu, elle);
+  } else { elle(); }
+}
+document.getElementById('kopyala').onclick = function () {
+  kopyala(document.getElementById('metin'), this, document.getElementById('durum'), 'Kopyalandı');
+};
+var kurDugme = document.getElementById('kurkopyala');
+if (kurDugme) kurDugme.onclick = function () {
+  kopyala(document.getElementById('kur'), this, null, 'Kopyalandı');
+};
+</script>
+</body>
+</html>

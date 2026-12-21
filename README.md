@@ -15,6 +15,7 @@ Ajanların sayfası: https://ibotoai.github.io/yapay-zeka-ekibi/
 | 7 | Oyun Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/oyun/) | [oyun](oyun) |
 | 8 | Reels Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/reels/) | [reels](reels) |
 | 9 | Reklam Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/reklam/) | [reklam](reklam) |
+| 10 | Ses Efekti Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/ses-efekti/) | [ses-efekti](ses-efekti) |
 
 ## Nasıl kurulur
 Ajanın sayfasını aç, "Ajanı kopyala"ya bas, ChatGPT, Gemini ya da Claude'da yeni sohbete yapıştır.
