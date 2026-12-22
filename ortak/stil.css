@@ -70,6 +70,20 @@ textarea {
   resize: vertical;
 }
 
+h2 { margin: 2.2rem 0 .3rem; font-size: 1.35rem; line-height: 1.3; color: #FBF8F2; }
+.alt { margin: 0 0 1rem; color: var(--soluk); }
+.repolar { list-style: none; margin: 0 0 2rem; padding: 0; display: grid; gap: .6rem; }
+.repolar a {
+  display: grid; grid-template-columns: 1.6rem 1fr auto; gap: .1rem .6rem; align-items: baseline;
+  padding: .85rem 1rem; border: 1px solid var(--cizgi); border-radius: 12px;
+  background: var(--yuzey); color: var(--yazi); text-decoration: none;
+}
+.repolar a:hover, .repolar a:focus-visible { border-color: var(--turuncu); }
+.repolar .no { color: var(--turuncu); font-weight: 700; }
+.repolar .ad { font-weight: 700; font-size: 1.1rem; }
+.repolar .yildiz { color: var(--soluk); font-size: .95rem; white-space: nowrap; }
+.repolar .oz { grid-column: 2 / -1; color: var(--soluk); font-size: 1rem; }
+
 .ekip { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--cizgi); }
 .ekip a {
   display: grid; grid-template-columns: 4.2rem 1fr; gap: .1rem .6rem;
