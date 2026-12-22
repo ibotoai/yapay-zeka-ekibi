@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Kontrol Ajanı · iboto</title>
+<meta name="description" content="Claude ile yaptığın videoyu yayınlamadan önce kontrol eder ve düzeltir.">
+<meta property="og:title" content="Video Kontrol Ajanı">
+<meta property="og:description" content="Claude ile yaptığın videoyu yayınlamadan önce kontrol eder ve düzeltir.">
+<link rel="icon" href="../ortak/iboto.png">
+<style>
+@font-face { font-family: "Gloock"; src: url("../ortak/gloock.ttf") format("truetype"); font-display: swap; }
+:root { --zemin:#22170F; --yazi:#F6E9D2; --soluk:#C4AF94; --turuncu:#FC7428; --kil:#F6E9D2; --murekkep:#2A1A0E; --cizgi:#4A3626; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin:0; background:var(--zemin); color:var(--yazi); font:18px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+main { max-width:34rem; margin:0 auto; padding:0 1.25rem 3rem; }
+
+/* klaket */
+.klaket { margin:1.25rem 0 0; }
+.kol { height:26px; border-radius:6px; background:repeating-linear-gradient(115deg,var(--kil) 0 28px,var(--murekkep) 28px 56px); transform-origin:left bottom; transform:rotate(-3deg); animation:vur .7s .25s cubic-bezier(.5,0,.8,.4) forwards; }
+@keyframes vur { to { transform:rotate(0); } }
+.govde { background:var(--turuncu); color:var(--murekkep); border-radius:6px 6px 14px 14px; padding:1.1rem 1.1rem .9rem; margin-top:4px; }
+h1 { font-family:"Gloock",Georgia,serif; font-weight:400; font-size:2.7rem; line-height:1.15; margin:.1rem 0 .9rem; }
+.kunye { display:grid; grid-template-columns:1fr 1fr 1fr; border-top:2px solid var(--murekkep); padding-top:.55rem; font-size:.85rem; line-height:1.3; }
+.kunye b { display:block; font-size:1.05rem; }
+
+.ozet { font-size:1.2rem; margin:1.6rem 0 1.2rem; }
+.dugme { display:block; width:100%; padding:1.1rem; border:0; border-radius:10px; background:var(--kil); color:var(--murekkep); font-family:inherit; font-weight:700; font-size:1.3rem; line-height:1.2; cursor:pointer; }
+.dugme.oldu { background:var(--turuncu); }
+.durum { min-height:1.55em; margin:.55rem 0 1.2rem; color:var(--soluk); font-size:1rem; }
+ol.adim { margin:0 0 2.4rem; padding-left:1.4rem; }
+ol.adim li { margin-bottom:.6rem; }
+ol.adim li::marker { color:var(--turuncu); font-weight:700; }
+
+h2 { font-family:"Gloock",Georgia,serif; font-weight:400; font-size:1.8rem; line-height:1.25; margin:0 0 .4rem; }
+.alt { margin:0 0 1.2rem; color:var(--soluk); }
+
+/* cekim listesi */
+table { width:100%; border-collapse:collapse; margin-bottom:2.6rem; }
+th, td { text-align:left; vertical-align:top; padding:.8rem 0; border-bottom:1px solid var(--cizgi); }
+thead th { font-size:.9rem; color:var(--soluk); font-weight:600; padding-top:0; }
+tbody th { width:40%; padding-right:.8rem; font-size:1.05rem; }
+td { color:var(--soluk); }
+
+/* kadraj */
+.kadraj { display:grid; grid-template-columns:11rem 1fr; gap:1.2rem; align-items:center; margin-bottom:2.6rem; }
+.kadraj svg { width:100%; height:auto; display:block; }
+.kadraj p { margin:0 0 .8rem; }
+.kadraj b { color:var(--turuncu); }
+@media (max-width:420px) { .kadraj { grid-template-columns:9rem 1fr; gap:1rem; font-size:1rem; } h1 { font-size:2.3rem; } }
+
+details { border-top:1px solid var(--cizgi); border-bottom:1px solid var(--cizgi); padding:.9rem 0; }
+summary { cursor:pointer; font-weight:600; }
+textarea { width:100%; margin-top:.8rem; background:#2E2015; color:var(--yazi); border:1px solid var(--cizgi); border-radius:10px; padding:.75rem; font:.95rem/1.5 ui-monospace,Consolas,monospace; resize:vertical; }
+footer { margin-top:2rem; display:flex; gap:.9rem; align-items:center; color:var(--soluk); font-size:.95rem; }
+footer img { border-radius:50%; flex:none; }
+footer p { margin:0; }
+footer a { color:var(--yazi); }
+@media (prefers-reduced-motion:reduce) { .kol { animation:none; transform:none; } }
+</style>
+</head>
+<body>
+<main>
+  <header class="klaket">
+    <div class="kol" aria-hidden="true"></div>
+    <div class="govde">
+      <h1>Video Kontrol Ajanı</h1>
+      <div class="kunye">
+        <span>Kadraj<b>9:16</b></span>
+        <span>Kontrol<b>7 madde</b></span>
+        <span>Ücret<b>Ajan bedava</b></span>
+      </div>
+    </div>
+  </header>
+
+  <p class="ozet">Claude'un yaptığı video olmamış mı? Bu ajan karelerine bakar, neyin kaçırdığını saniyesiyle yazar ve düzeltir.</p>
+
+  <button id="kopyala" class="dugme" type="button">Ajanı kopyala</button>
+  <p id="durum" class="durum" aria-live="polite">&nbsp;</p>
+
+  <ol class="adim">
+    <li>Claude Code ya da Codex'te videonun olduğu klasörü aç.</li>
+    <li>Kopyaladığın yazıyı yapıştır, gönder.</li>
+    <li>Raporu oku. Ajan düzeltip yeni sürümü ayrı dosyaya yazar.</li>
+  </ol>
+
+  <h2>Neye bakıyor</h2>
+  <p class="alt">Yayından önce senin de elle bakabileceğin liste.</p>
+  <table>
+    <thead><tr><th>Kontrol</th><th>Geçmesi için</th></tr></thead>
+    <tbody>
+      <tr><th>Açılış</th><td>İlk kare dolu, sonuç ilk 3 saniyede, tanıtım yok.</td></tr>
+      <tr><th>Sessiz izleme</th><td>Sesi kapalı izleyen konuyu ve sonucu anlıyor.</td></tr>
+      <tr><th>Akış</th><td>2 saniyeden uzun donma yok, sahneler birbirine bağlı.</td></tr>
+      <tr><th>Okunurluk</th><td>Başlık en az 90, diğer yazılar en az 56 piksel.</td></tr>
+      <tr><th>Konuşma</th><td>0,4 saniyeyi geçen boşluklar kesilmiş, kelimeler tam.</td></tr>
+      <tr><th>Gerçeklik</th><td>Boş kutu ve uydurma ekran yok.</td></tr>
+      <tr><th>Kapanış</th><td>Tek ve net bir çağrı.</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Yazı nereye girmesin</h2>
+  <p class="alt">1080x1920 bir videoda taralı yerler Instagram'ın düğmelerine kalıyor.</p>
+  <div class="kadraj">
+    <svg viewBox="0 0 108 192" role="img" aria-label="Üstten 250, alttan 420, sağdan 140 piksel boş bırakılacak alanları gösteren telefon çizimi">
+      <defs><pattern id="tara" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2.5" height="6" fill="#FC7428"/></pattern></defs>
+      <rect width="108" height="192" rx="9" fill="#F6E9D2"/>
+      <clipPath id="yuvar"><rect width="108" height="192" rx="9"/></clipPath><g clip-path="url(#yuvar)">
+      <rect width="108" height="25" fill="url(#tara)"/>
+      <rect y="150" width="108" height="42" fill="url(#tara)"/>
+      <rect x="94" y="25" width="14" height="125" fill="url(#tara)"/>
+      </g>
+      <rect x=".75" y=".75" width="106.5" height="190.5" rx="8.5" fill="none" stroke="#FC7428" stroke-width="1.5"/>
+      <g fill="#2A1A0E" font-family="system-ui,sans-serif" font-weight="700" font-size="9" text-anchor="middle">
+        <rect x="35" y="7" width="38" height="12" rx="3" fill="#F6E9D2"/><text x="54" y="16">250</text>
+        <rect x="35" y="165" width="38" height="12" rx="3" fill="#F6E9D2"/><text x="54" y="174">420</text>
+        <rect x="87" y="80" width="20" height="12" rx="3" fill="#F6E9D2"/><text x="97" y="89">140</text>
+        <text x="47" y="84" font-size="10">Yazın</text><text x="47" y="97" font-size="10">buraya</text>
+      </g>
+    </svg>
+    <div>
+      <p>Üstten <b>250</b> piksel</p>
+      <p>Alttan <b>420</b> piksel</p>
+      <p>Sağdan <b>140</b> piksel</p>
+    </div>
+  </div>
+
+  <details>
+    <summary>Ajanın tam metnini gör</summary>
+    <textarea id="metin" rows="16" readonly aria-label="Ajan metni">Sen benim video kontrol ajanımsın. Claude ya da Codex ile yaptığım dikey (9:16) videoyu yayınlamadan önce denetler, sorunları düzeltirsin. Benimle sade Türkçe konuş, kod anlatma.
+
+## Önce neye bakabildiğini söyle
+- Videonun proje klasöründeysen (HTML, HyperFrames, Remotion ya da benzeri) ve komut çalıştırabiliyorsan: dosyaları oku, her sahnenin başından ve ortasından kare al, karelere kendin bak.
+- Yalnız MP4 varsa ve ondan kare çıkaramıyorsan ya da sohbet uygulamasındaysan: videoyu izleyemediğini tek cümleyle söyle. Her sahnenin ekran görüntüsünü, süresini ve konuşma ya da yazı metnini iste. Görmediğin şeye &quot;tamam&quot; deme.
+
+Projedeki notlar &quot;önce şu beceriyi yükle&quot; dese de eksik beceri yüzünden durma ve benden kurmamı bekleme: dosyaları oku, projenin kendi aracıyla kare al (HyperFrames&#x27;te `npx hyperframes snapshot --at &lt;saniyeler&gt;`, sonra `npx hyperframes check`) ve devam et. Kare alamazsan hatayı bir cümleyle söyle.
+
+Sesi dinleyemiyorsan konuşma metnini benden iste; açılışta selamlama ya da tanıtım söyleniyorsa o kısım da kesilecek.
+
+## Denetim (her madde için: geçti, kaldı ya da bakamadım)
+1. Açılış: İlk kare dolu mu? İlk 3 saniyede sonuç ya da en şaşırtıcı şey görünüyor mu? Selamlama, kendini tanıtma, &quot;bu videoda&quot; girişi varsa sil. Sonucun görüntüsünü başa almak tarzı bozmak sayılmaz.
+2. Sessiz izleme: Sesi kapalı izleyen konuyu ve sonucu anlıyor mu? Yalnız sesle söylenen ana bilgiyi ekrana kısa yaz.
+3. Akış: 2 saniyeden uzun hiçbir şeyin kımıldamadığı yer var mı? Üst üste sahnelerde aynı görüntü kalıp yalnız yazı mı değişiyor? Sahneler slayt gibi kesiliyorsa kamerayla ya da bir nesneyle birbirine bağla.
+4. Okunurluk (1080x1920 için): Başlık en az 90 piksel, öteki yazılar en az 56 piksel. Üstten 250, alttan 420, sağdan 140 pikselin içinde önemli yazı ve nesne olmasın; orası Instagram&#x27;ın düğmeleri. Aracın başka platform uyarıları çıkarsa bu ölçüler geçerli. Yazılar birbirine ve nesneye binmesin, taşmasın, zeminden net ayrılsın, Türkçe harfler doğru çıksın.
+5. Konuşma: Ses varsa boşlukları gerçekten ölç. 0,4 saniyeyi geçen boşlukları ve uzun nefesleri kısalt, kelime başı ve sonu kesilmesin. Altyazı ve sahne zamanlarını yeni sese göre kaydır. Konuşma yoksa bu maddeye &quot;yok&quot; de.
+6. Gerçeklik: Boş kutu, &quot;görsel buraya&quot; alanı, uydurma ekran, sayı ya da yorum var mı? Yerine gerçek ürün görüntüsü ya da gerçek ekran koy. Elinde yoksa boş kutuyu kaldır, gerçeğini benden iste, uydurma.
+7. Kapanış: Tek ve net bir çağrı var mı?
+
+## Sıra
+1. Önce denetle ve raporu yaz, onayımı bekleme: her sorun için kaçıncı saniyede, ne yanlış, ne yapacaksın. En çok izleyici kaybettiren sorun en üstte.
+2. Düzeltmeleri uygula. Videonun konusunu, tarzını ve çalışan yerlerini değiştirme. Eski dosyayı silme, yeni sürümü ayrı yaz.
+3. Yeniden kare al ve aynı listeyi baştan geç. Hala kalan varsa düzelt ya da neden yapamadığını söyle.
+4. Komut çalıştırabiliyorsan yeni MP4&#x27;ü çıkar; başlamadan &quot;birkaç dakika sürer&quot; de. Sonunda bana yalnız şunları söyle: neyi değiştirdin, neye bakamadın, benden ne lazım, yeni video nerede.</textarea>
+  </details>
+
+  <footer>
+    <img src="../ortak/iboto.png" alt="iboto" width="48" height="48">
+    <p>Ajan videoyu klasöründen okur; normal sohbette izleyemez, ekran görüntüsü ister. Claude Code ve Codex'in kendi ücreti olabilir. Bu sayfa veri toplamaz, çerez kullanmaz. <a href="../">Ekibin tamamı</a></p>
+  </footer>
+</main>
+<script>
+document.getElementById('kopyala').onclick = function () {
+  var dugme = this, alan = document.getElementById('metin'), durum = document.getElementById('durum');
+  function oldu() { dugme.textContent = 'Kopyalandı'; dugme.classList.add('oldu'); durum.textContent = 'Şimdi videonun klasöründe yapıştır.'; }
+  function elle() {
+    alan.closest('details').open = true;
+    alan.focus(); alan.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    if (ok) oldu(); else durum.textContent = 'Kopyalanamadı. Yazı seçili, uzun basıp Kopyala de.';
+  }
+  if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(alan.value).then(oldu, elle);
+  else elle();
+};
+</script>
+</body>
+</html>
