@@ -43,12 +43,7 @@ thead th { font-size:.9rem; color:var(--soluk); font-weight:600; padding-top:0; 
 tbody th { width:40%; padding-right:.8rem; font-size:1.05rem; }
 td { color:var(--soluk); }
 
-/* kadraj */
-.kadraj { display:grid; grid-template-columns:11rem 1fr; gap:1.2rem; align-items:center; margin-bottom:2.6rem; }
-.kadraj svg { width:100%; height:auto; display:block; }
-.kadraj p { margin:0 0 .8rem; }
-.kadraj b { color:var(--turuncu); }
-@media (max-width:420px) { .kadraj { grid-template-columns:9rem 1fr; gap:1rem; font-size:1rem; } h1 { font-size:2.3rem; } }
+@media (max-width:420px) { h1 { font-size:2.3rem; } }
 
 details { border-top:1px solid var(--cizgi); border-bottom:1px solid var(--cizgi); padding:.9rem 0; }
 summary { cursor:pointer; font-weight:600; }
@@ -99,32 +94,6 @@ footer a { color:var(--yazi); }
       <tr><th>Kapanış</th><td>Tek ve net bir çağrı.</td></tr>
     </tbody>
   </table>
-
-  <h2>Yazı nereye girmesin</h2>
-  <p class="alt">1080x1920 bir videoda taralı yerler Instagram'ın düğmelerine kalıyor.</p>
-  <div class="kadraj">
-    <svg viewBox="0 0 108 192" role="img" aria-label="Üstten 250, alttan 420, sağdan 140 piksel boş bırakılacak alanları gösteren telefon çizimi">
-      <defs><pattern id="tara" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="2.5" height="6" fill="#FC7428"/></pattern></defs>
-      <rect width="108" height="192" rx="9" fill="#F6E9D2"/>
-      <clipPath id="yuvar"><rect width="108" height="192" rx="9"/></clipPath><g clip-path="url(#yuvar)">
-      <rect width="108" height="25" fill="url(#tara)"/>
-      <rect y="150" width="108" height="42" fill="url(#tara)"/>
-      <rect x="94" y="25" width="14" height="125" fill="url(#tara)"/>
-      </g>
-      <rect x=".75" y=".75" width="106.5" height="190.5" rx="8.5" fill="none" stroke="#FC7428" stroke-width="1.5"/>
-      <g fill="#2A1A0E" font-family="system-ui,sans-serif" font-weight="700" font-size="9" text-anchor="middle">
-        <rect x="35" y="7" width="38" height="12" rx="3" fill="#F6E9D2"/><text x="54" y="16">250</text>
-        <rect x="35" y="165" width="38" height="12" rx="3" fill="#F6E9D2"/><text x="54" y="174">420</text>
-        <rect x="87" y="80" width="20" height="12" rx="3" fill="#F6E9D2"/><text x="97" y="89">140</text>
-        <text x="47" y="84" font-size="10">Yazın</text><text x="47" y="97" font-size="10">buraya</text>
-      </g>
-    </svg>
-    <div>
-      <p>Üstten <b>250</b> piksel</p>
-      <p>Alttan <b>420</b> piksel</p>
-      <p>Sağdan <b>140</b> piksel</p>
-    </div>
-  </div>
 
   <details>
     <summary>Ajanın tam metnini gör</summary>
