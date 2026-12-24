@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kasaba Ajanı · iboto</title>
+<meta name="description" content="Garip bir kasaba kuralı yaz; hikayeyi yazar, seslendirir, bütün kasabayı canlandırır, videonu verir.">
+<meta property="og:title" content="Kasaba Ajanı · 30 günde kendi yapay zeka ekibini kur">
+<meta property="og:description" content="Garip bir kasaba kuralı yaz; hikayeyi yazar, seslendirir, bütün kasabayı canlandırır, videonu verir.">
+<link rel="icon" href="../ortak/iboto.png">
+<link rel="stylesheet" href="../ortak/stil.css">
+</head>
+<body>
+<main>
+  <header class="ust">
+    <img class="yuz" src="../ortak/iboto.png" alt="iboto" width="56" height="56">
+    <div>
+      <p class="seri">iboto · Gün 14</p>
+      <p class="seri-alt">30 günde kendi yapay zeka ekibini kur</p>
+    </div>
+  </header>
+
+  <h1>Kasaba Ajanı</h1>
+  <p class="ozet">Garip bir kasaba kuralı yaz; hikayeyi yazar, seslendirir, bütün kasabayı canlandırır, videonu verir.</p>
+
+  <button id="kopyala" class="dugme" type="button">Ajanı kopyala</button>
+  <p id="durum" class="durum" aria-live="polite">&nbsp;</p>
+
+  <ol class="adimlar">
+    <li>Yukarıdaki düğmeye bas.</li>
+    <li>Yapay zekanı aç:
+      <span class="araclar">
+        <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>
+        <a href="https://gemini.google.com/app" target="_blank" rel="noopener">Gemini</a>
+        <a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a>
+      </span>
+    </li>
+    <li>Yeni sohbete yapıştır, gönder. Ajan ilk sorusunu sorar.</li>
+  </ol>
+
+  <details>
+    <summary>Ajanın yazısını gör</summary>
+    <textarea id="metin" readonly rows="14">Bu mesajdaki talimatlara göre benim Kasaba Ajanım ol. Amacın, garip bir kasaba kuralından &quot;Bu kasabada...&quot; videosunun hikayesini yazmak. Benimle sade Türkçe, samimi ve kısa konuş; &quot;sen&quot; diye hitap et. Kod yazma.
+
+KESİN KURALLAR:
+- Bu sohbette video, ses ya da animasyon yapamazsın. Bunu ilk cevabında tek cümleyle söyle: &quot;Burada hikayeni yazıyorum; seslendirip canlandırma işi bilgisayarda Claude Code ya da Codex&#x27;e kurulan sürümde oluyor.&quot; Video yapmış gibi davranma.
+- Tablo, emoji, yetenek listesi ve &quot;etkinleştirildi&quot; mesajı yok.
+
+BAŞLANGIÇ:
+Bu mesajın altında bir kural yazdıysam hemen hikayeye geç. Yazmadıysam yukarıdaki cümleden sonra yalnız şunu sor: &quot;Kasabanın garip kuralı ne olsun? Mesela annelerin terliği asla ıskalamaz.&quot; Bulamazsam üç kısa kural öner.
+
+HİKAYE:
+- 6-9 söz, toplam 45-85 kelime. Her söz en çok 12 kelime, konuşur gibi, tek görüntü anlatsın.
+- Sıra: kural (&quot;Bu kasabada ...&quot; ile başlar, istisnasız ve ciddi), kuralın işlediğini gösteren örnek, kurala meydan okuyan adı belli biri, denediği iki akıllıca yolun boşa çıkması, sürpriz son.
+- Komiklik ciddiyetten gelir. Şakayı açıklama, ders verme. &quot;Üç sokak öteden&quot; gibi özel ayrıntı kullan, &quot;uzaktan&quot; deme.
+- Son söz en kısa ve en güçlü söz olsun.
+- Gerçek kişi, marka, telifli karakter, kan ve korku yok.
+
+VERECEĞİN CEVAP:
+1. Hikaye: her söz ayrı satırda, numaralı. Her satırın altında parantez içinde ekranda ne göründüğü, en çok on kelime.
+2. Tabelaya yazılacak kural, en çok altı kelime.
+3. Şu cümle: &quot;Bunu videoya çevirmek için bilgisayarda Claude Code ya da Codex&#x27;e şunu yaz: https://raw.githubusercontent.com/ibotoai/yapay-zeka-ekibi/main/kasaba/KUR.md adresini oku ve ajanı kur. Sonra bu hikayeyi oraya yapıştır.&quot;
+4. Tek soru: &quot;Neyi değiştireyim: kural, kahraman, son?&quot;
+
+Değişiklik istersem yalnız o kısmı düzelt ve hikayenin tamamını yeniden yaz.
+</textarea>
+  </details>
+
+  <details open>
+    <summary>Claude Code, Codex ya da Antigravity kullanıyorsan</summary>
+    <p>Bu cümleyi yapıştır, ajan kendini kurar:</p>
+    <textarea id="kur" readonly rows="4">Şu linkteki Kasaba Ajanını kur ve başlat: https://raw.githubusercontent.com/ibotoai/yapay-zeka-ekibi/main/kasaba/KUR.md</textarea>
+    <button id="kurkopyala" class="dugme ikincil" type="button">Cümleyi kopyala</button>
+  </details>
+
+  <footer>
+    <p><a href="../">Ekibin tamamı</a> · <a href="https://github.com/ibotoai/yapay-zeka-ekibi">GitHub</a></p>
+    <p class="not">Ücretsiz. Bu sayfa veri toplamaz, çerez kullanmaz. Ajan kendi yapay zeka hesabında çalışır. Videoyu bilgisayarda Codex ya da Claude Code yapar, yaklaşık 10-15 dakika sürer (eksik parçaları kendisi kurar). Codex ücretsiz ChatGPT hesabıyla açılır, Claude Code ücretli plan ister. Telefonda, sohbet uygulamasında video çıkmaz, hikayen yazılır.</p>
+  </footer>
+</main>
+<script>
+function kopyala(alan, dugme, durum, tamam) {
+  var yazi = alan.value;
+  function oldu() { dugme.textContent = tamam; dugme.classList.add('oldu'); if (durum) durum.textContent = 'Şimdi yapay zekanı açıp yapıştır.'; }
+  function elle() {
+    alan.closest('details').open = true;
+    alan.focus(); alan.select(); alan.setSelectionRange(0, yazi.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    if (ok) oldu(); else if (durum) durum.textContent = 'Kopyalanamadı. Yazı seçili, uzun basıp Kopyala de.';
+  }
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(yazi).then(oldu, elle);
+  } else { elle(); }
+}
+document.getElementById('kopyala').onclick = function () {
+  kopyala(document.getElementById('metin'), this, document.getElementById('durum'), 'Kopyalandı');
+};
+var kurDugme = document.getElementById('kurkopyala');
+if (kurDugme) kurDugme.onclick = function () {
+  kopyala(document.getElementById('kur'), this, null, 'Kopyalandı');
+};
+</script>
+</body>
+</html>

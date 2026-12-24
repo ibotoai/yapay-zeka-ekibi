@@ -19,6 +19,7 @@ Ajanların sayfası: https://ibotoai.github.io/yapay-zeka-ekibi/
 | 11 | Motion Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/motion/) | [motion](motion) |
 | 12 | Efekt Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/efekt/) | [efekt](efekt) |
 | 13 | 3D Sahne Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/sahne/) | [sahne](sahne) |
+| 14 | Kasaba Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/kasaba/) | [kasaba](kasaba) |
 
 ## Nasıl kurulur
 Ajanın sayfasını aç, "Ajanı kopyala"ya bas, ChatGPT, Gemini ya da Claude'da yeni sohbete yapıştır.

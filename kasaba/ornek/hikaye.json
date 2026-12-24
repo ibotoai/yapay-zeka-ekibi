@@ -1,0 +1,17 @@
+{
+  "ad": "Son dilim",
+  "kural": "Son dilim böreği kimse yiyemez",
+  "ses": "ahmet",
+  "hiz": 15,
+  "muzik": "neseli",
+  "isik": "gunduz",
+  "planlar": [
+    { "soz": "Bu kasabada son dilim böreği kimse yiyemez." },
+    { "soz": "Herkes birbirine sen ye der, kimse elini uzatmaz." },
+    { "soz": "O dilim kırk yıldır tabakta duruyor.", "bekle": 0.3 },
+    { "soz": "Bir gün Ali dayanamadı, böreği kaptı!", "bekle": 0.3 },
+    { "soz": "Bütün kasaba sustu.", "bekle": 0.8 },
+    { "soz": "Ali yutkundu, böreği geri koydu.", "bekle": 0.2 },
+    { "soz": "Yok ya, dedi. Sen ye.", "bekle": 1.2 }
+  ]
+}
