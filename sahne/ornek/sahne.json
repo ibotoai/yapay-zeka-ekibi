@@ -1,0 +1,17 @@
+{
+  "boy": "dikey",
+  "sure": 5,
+  "isik": "gunduz",
+  "renk": "#E9A679",
+  "odak": ["phone", "ring", "mug", "kbase", "micbase", "leaf"],
+  "kamera": {"hareket": "savrul", "yon": 11, "yukseklik": 12, "doluluk": 1.0, "mercek": 38},
+  "olaylar": [
+    {"parca": ["book1", "book2", "book3"], "tur": "dus", "an": 0.6},
+    {"parca": ["pot", "soil", "leaf"], "tur": "dus", "an": 1.1},
+    {"parca": ["mug", "coffee"], "tur": "dus", "an": 1.6},
+    {"parca": ["kbase", "key", "esc"], "tur": "kay_sag", "an": 2.1},
+    {"parca": ["ring"], "tur": "yan", "an": 3.0},
+    {"parca": ["screen"], "tur": "yan", "an": 3.6},
+    {"parca": ["phone", "screen", "clamp", "pole", "hub", "leg"], "tur": "zipla", "an": 3.6, "sure": 0.5}
+  ]
+}
