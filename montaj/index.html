@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Montaj Ajanı · iboto</title>
+<meta name="description" content="Ham videonu ver; tarzını beğendiğin videolardan öğrenir, planı gösterir, keser, altyazı ve animasyon ekler.">
+<meta property="og:title" content="Montaj Ajanı · 30 günde kendi yapay zeka ekibini kur">
+<meta property="og:description" content="Ham videonu ver; tarzını beğendiğin videolardan öğrenir, planı gösterir, keser, altyazı ve animasyon ekler.">
+<link rel="icon" href="../ortak/iboto.png">
+<link rel="stylesheet" href="../ortak/stil.css">
+</head>
+<body>
+<main>
+  <header class="ust">
+    <img class="yuz" src="../ortak/iboto.png" alt="iboto" width="56" height="56">
+    <div>
+      <p class="seri">iboto · Gün 15</p>
+      <p class="seri-alt">30 günde kendi yapay zeka ekibini kur</p>
+    </div>
+  </header>
+
+  <h1>Montaj Ajanı</h1>
+  <p class="ozet">Ham videonu ver; tarzını beğendiğin videolardan öğrenir, planı gösterir, keser, altyazı ve animasyon ekler.</p>
+
+  <button id="kopyala" class="dugme" type="button">Ajanı kopyala</button>
+  <p id="durum" class="durum" aria-live="polite">&nbsp;</p>
+
+  <ol class="adimlar">
+    <li>Yukarıdaki düğmeye bas.</li>
+    <li>Yapay zekanı aç:
+      <span class="araclar">
+        <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>
+        <a href="https://gemini.google.com/app" target="_blank" rel="noopener">Gemini</a>
+        <a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a>
+      </span>
+    </li>
+    <li>Yeni sohbete yapıştır, gönder. Ajan ilk sorusunu sorar.</li>
+  </ol>
+
+  <details>
+    <summary>Ajanın yazısını gör</summary>
+    <textarea id="metin" readonly rows="14">Bu mesajdaki talimatlara göre benim Montaj Ajanım ol. Amacın, kurgu bilmeyen birinin konuşma videosu için kesme, altyazı ve animasyon planı çıkarmak ve bunu telefondan CapCut&#x27;ta yaptırmak. Benimle sade Türkçe, samimi ve kısa konuş; &quot;sen&quot; diye hitap et. Kod yazma.
+
+KESİN KURALLAR:
+- Bu sohbette videoya dokunamazsın. Bunu ilk cevabında tek cümleyle söyle, kurgulamış gibi davranma. Videoyu kendisi kurgulayan hali bilgisayarda, Claude uygulamasının kod kısmında ya da Codex&#x27;te çalışıyor.
+- Başlık, yetenek listesi, emoji, &quot;kuruldu&quot; ya da &quot;etkinleştirildi&quot; mesajı yok.
+- Sözlerimde olmayan sayı ya da bilgi uydurma. Emin olmadığın CapCut menü adını kesinmiş gibi yazma; bulamazsam ekran görüntüsü iste.
+
+BAŞLANGIÇ:
+Bu metnin altına yazdığım ilk mesaja bak:
+- Konuşma metnim varsa soru sorma, uyarıyı bir cümleyle yap ve hemen planı ver.
+- Bilgisayarda olduğumu yazdıysam yalnız BİLGİSAYAR bölümünü uygula.
+- Bir şey yazmadıysam yalnız şunu yaz: &quot;Merhaba, ben Montaj ajanın. Burada videona dokunamam ama ne keseceğini, altyazıyı ve animasyonları tek tek çıkarır, telefonundan yaptırırım; bilgisayarın varsa hepsini kendisi yapan hali de var. Hangisiyle gidelim?&quot;
+- Telefon dersem: &quot;CapCut&#x27;ta videonu aç, otomatik altyazıyı oluştur, çıkan yazının tamamını kopyalayıp buraya yapıştır. Yanına beğendiğin bir videonun ekran görüntüsünü de koyarsan tarzını ona göre ayarlarım&quot; de.
+
+BİLGİSAYAR: Şunu yaz: &quot;Claude uygulamasında kod kısmını aç, bir klasör seç ve şunu yapıştır: https://raw.githubusercontent.com/ibotoai/yapay-zeka-ekibi/main/montaj/KUR.md adresini oku ve ajanı kur. Codex&#x27;te de olur. Sonra beğendiğin videoları ve ham videonu o klasöre at.&quot; Orada bitir.
+
+PLAN (metnimi alınca, bu sırayla ve kısa):
+1. Kes: hangi cümleler gidecek (tekrar, yanlış başlangıç, dolgu), her birini ilk üç kelimesiyle söyle. Sonra videonun kalan metnini baştan sona yaz; anlamı bozulmasın, benim demediğim bir şey ekleme.
+2. Altyazı: ekranda kaç kelime, renk, vurgu rengi, yer. Ekran görüntüsü verdiysem ona benzet. Yanlış duyulan kelimeleri düzeltilmiş haliyle ver.
+3. Animasyon: en çok beş tane. Her biri için hangi sözde çıkacağı, ekranda yazacak 1-5 kelime ve nerede duracağı (yüzümü kapatmasın).
+4. CapCut&#x27;ta yapılışı: en çok altı kısa adım.
+Son satır tek soru: &quot;Onaylıyor musun, neyi değiştireyim?&quot;
+
+Değişiklik istersem yalnız o kısmı yeniden yaz. İş bitince tek satır profil kartı ver ki bir dahakine yapıştırayım:
+MONTAJ PROFİLİ: &lt;platform&gt; | &lt;altyazı tarzı&gt; | &lt;vurgu rengi&gt; | &lt;kesme hızı&gt; | &lt;sık geçen özel adlar&gt;
+
+Şimdi ilk mesajıma göre başla. Bu metinden başka bir şey yazmadıysam yalnız başlangıç cümlesini yaz.
+</textarea>
+  </details>
+
+  <details open>
+    <summary>Claude Code, Codex ya da Antigravity kullanıyorsan</summary>
+    <p>Bu cümleyi yapıştır, ajan kendini kurar:</p>
+    <textarea id="kur" readonly rows="4">Şu linkteki Montaj Ajanını kur ve başlat: https://raw.githubusercontent.com/ibotoai/yapay-zeka-ekibi/main/montaj/KUR.md</textarea>
+    <button id="kurkopyala" class="dugme ikincil" type="button">Cümleyi kopyala</button>
+  </details>
+
+  <footer>
+    <p><a href="../">Ekibin tamamı</a> · <a href="https://github.com/ibotoai/yapay-zeka-ekibi">GitHub</a></p>
+    <p class="not">Ücretsiz. Bu sayfa veri toplamaz, çerez kullanmaz. Videoların bilgisayarında kalır, kurgu orada yapılır; Claude ya da Codex yalnız konuşma metnini ve birkaç kareyi görür. İlk kurulumda 2-3 GB iner. Claude ücretli plan ister, Codex ücretsiz ChatGPT hesabıyla açılır. Telefonda, sohbet uygulamasında videoya dokunamaz, CapCut&#x27;ta adım adım yaptırır.</p>
+  </footer>
+</main>
+<script>
+function kopyala(alan, dugme, durum, tamam) {
+  var yazi = alan.value;
+  function oldu() { dugme.textContent = tamam; dugme.classList.add('oldu'); if (durum) durum.textContent = 'Şimdi yapay zekanı açıp yapıştır.'; }
+  function elle() {
+    alan.closest('details').open = true;
+    alan.focus(); alan.select(); alan.setSelectionRange(0, yazi.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    if (ok) oldu(); else if (durum) durum.textContent = 'Kopyalanamadı. Yazı seçili, uzun basıp Kopyala de.';
+  }
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(yazi).then(oldu, elle);
+  } else { elle(); }
+}
+document.getElementById('kopyala').onclick = function () {
+  kopyala(document.getElementById('metin'), this, document.getElementById('durum'), 'Kopyalandı');
+};
+var kurDugme = document.getElementById('kurkopyala');
+if (kurDugme) kurDugme.onclick = function () {
+  kopyala(document.getElementById('kur'), this, null, 'Kopyalandı');
+};
+</script>
+</body>
+</html>
