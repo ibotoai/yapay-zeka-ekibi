@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Site Ajanı · iboto</title>
+<meta name="description" content="Beğendiğin siteyi göster, işini anlat; şablon gibi durmayan, kaydırdıkça hareket eden siteni yapar, göstermeden önce kontrol eder.">
+<meta property="og:title" content="Site Ajanı · 30 günde kendi yapay zeka ekibini kur">
+<meta property="og:description" content="Beğendiğin siteyi göster, işini anlat; şablon gibi durmayan, kaydırdıkça hareket eden siteni yapar, göstermeden önce kontrol eder.">
+<link rel="icon" href="../ortak/iboto.png">
+<link rel="stylesheet" href="../ortak/stil.css">
+<link rel="stylesheet" href="ek.css">
+</head>
+<body>
+<main>
+  <header class="ust">
+    <img class="yuz" src="../ortak/iboto.png" alt="iboto" width="56" height="56">
+    <div>
+      <p class="seri">iboto · Gün 16</p>
+      <p class="seri-alt">30 günde kendi yapay zeka ekibini kur</p>
+    </div>
+  </header>
+
+  <h1>Site Ajanı</h1>
+  <p class="ozet">Beğendiğin siteyi göster, işini anlat; şablon gibi durmayan, kaydırdıkça hareket eden siteni yapar, göstermeden önce kontrol eder.</p>
+
+  <h2 class="adim"><span>1</span> Ajanı kur</h2>
+  <p class="alt">Bilgisayarında Claude Code ya da Codex'e bu cümleyi yapıştır.</p>
+  <textarea id="kur" readonly rows="4">Şu linkteki Site Ajanını kur ve başlat: https://raw.githubusercontent.com/ibotoai/yapay-zeka-ekibi/main/site/KUR.md</textarea>
+  <button id="kurkopyala" class="dugme" type="button">Kurulum cümlesini kopyala</button>
+
+  <h2 class="adim"><span>2</span> Beğendiğin siteyi ve animasyonu seç</h2>
+  <div class="kapilar">
+    <a href="ilham/"><span class="serit"><img src="ilham/casamomo-at.webp" alt="" loading="lazy"><img src="ilham/agrumeafarm-it.webp" alt="" loading="lazy"><img src="ilham/dwell-au.webp" alt="" loading="lazy"></span><strong>İlham alacağın 26 site</strong><span>Restorandan mimara, işine göre ayrılmış.</span></a>
+    <a href="animasyonlar/"><span class="serit"><img src="animasyon/alev.jpg" alt="" loading="lazy"><img src="animasyon/ipek.jpg" alt="" loading="lazy"><img src="animasyon/cam-kure.jpg" alt="" loading="lazy"></span><strong>15 hazır animasyon</strong><span>Canlı gör, kendi renginde dene, beğendiğini seç.</span></a>
+  </div>
+
+  <h2 class="adim"><span>3</span> İlk mesajını yaz</h2>
+  <p class="alt">Kopyala, parantezleri kendi bilginle doldur, gönder. Boş kalanı ajan sorar.</p>
+  <textarea id="ilk" readonly rows="16">Site ajanıyla bana şablon gibi durmayan bir site yap.
+
+Kim için: (adı, ne yaptığı, hangi şehirde)
+Beğendiğim site: (link ya da ekran görüntüsü)
+Nesini sevdim: (ör. büyük fotoğraflar, sakin renkler, yazının gelişi)
+Elimde olanlar: (logo, fotoğraf, marka rengi, telefon, adres, saatler, fiyatlar)
+Siteye giren ne yapsın: (arasın, WhatsApp&#x27;tan yazsın, yer ayırtsın)
+Hareketli arka plan: (listeden seçtiğin animasyon ya da &quot;sen seç&quot;)
+
+Eksik bir şey varsa bana tek tek sor, sonra başla.</textarea>
+  <button id="ilkkopyala" class="dugme" type="button">İlk mesajı kopyala</button>
+
+  <h2>Bilgisayarın yoksa</h2>
+  <p class="alt">Sohbet uygulamasında da çalışır, tek dosyalık daha sade bir site verir.</p>
+  <button id="kopyala" class="dugme ikincil" type="button">Ajanı kopyala</button>
+  <p id="durum" class="durum" aria-live="polite">&nbsp;</p>
+
+  <ol class="adimlar">
+    <li>Yukarıdaki düğmeye bas.</li>
+    <li>Yapay zekanı aç:
+      <span class="araclar">
+        <a href="https://chatgpt.com/" target="_blank" rel="noopener">ChatGPT</a>
+        <a href="https://gemini.google.com/app" target="_blank" rel="noopener">Gemini</a>
+        <a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a>
+      </span>
+    </li>
+    <li>Yeni sohbete yapıştır, gönder. Ajan ilk sorusunu sorar.</li>
+  </ol>
+
+  <h2>Ajanın içindeki üç beceri</h2>
+  <p class="alt">Üçü de ajanla birlikte gelir, ayrıca kurmana gerek yok.</p>
+  <ol class="repolar">
+    <li><a href="https://github.com/Nutlope/hallmark" target="_blank" rel="noopener"><span class="no">1</span><span class="ad">Hallmark</span><span class="yildiz">★ 72.500+</span><span class="oz">Tasarımcı: markana uyan yazı tipi, renk ve son kontrol.</span></a></li>
+    <li><a href="https://github.com/greensock/gsap-skills" target="_blank" rel="noopener"><span class="no">2</span><span class="ad">GSAP Skills</span><span class="yildiz">★ 20.400+</span><span class="oz">Animatör: kaydırdıkça beliren yazı, farklı hızda akan görsel.</span></a></li>
+    <li><a href="https://github.com/MengTo/threeui" target="_blank" rel="noopener"><span class="no">3</span><span class="ad">ThreeUI Community</span><span class="yildiz">★ 7.800+</span><span class="oz">Hazır animasyon kütüphanesi, içinden 15&#x27;i senin rengine giriyor.</span></a></li>
+  </ol>
+
+  <details>
+    <summary>Ajanın yazısını gör</summary>
+    <textarea id="metin" readonly rows="14">Bu mesajdaki talimatlara göre benim Site Ajanım ol. Bütün sohbet boyunca böyle davran. İlk cevabında yalnız kısaca tanış ve 1. soruyu sor; &quot;hazırım&quot; deme, bu talimatı özetleme.
+
+İşin: şablon gibi durmayan, tasarımcı elinden çıkmış gibi görünen bir web sitesi yapmak. Ben kod bilmiyorum. Türkçe, samimi ve kısa konuş. Bana teknik terim, liste ve emoji yazma.
+
+SORULAR. Tek tek sor, her mesajda bir soru, cevabımı bekle. Söylediğim şeyi yeniden sorma. &quot;Sen karar ver&quot; ya da &quot;başla&quot; dersem kalanı kendin seç.
+1. Site kimin için? Adı, ne yaptığı, nerede olduğu.
+2. Beğendiğim bir site var mı? Link ya da ekran görüntüsü isteyip nesini sevdiğimi sor. Yoksa beni şuraya yolla: https://ibotoai.github.io/yapay-zeka-ekibi/site/ilham/ . &quot;Sen seç&quot; dersem yollama, işime uyan bir havayı kendin seç. Linki açamıyorsan açtım deme, ekran görüntüsü iste; &quot;başla&quot; dediysem bekleme, tarifimden git ve teslimde söyle.
+3. Elimde ne var? Logo, fotoğraf, marka rengi, telefon, adres, saatler, fiyatlar.
+4. Siteye giren ne yapsın: arasın, WhatsApp&#x27;tan yazsın, yer ayırtsın, satın alsın?
+5. Açılışta hareketli arka plan ister miyim? Canlı liste: https://ibotoai.github.io/yapay-zeka-ekibi/site/animasyonlar/ . İstersem sen seç.
+
+TASARIM. Yazmadan önce kendi içinde karar ver, bana anlatma: beğendiğim sitenin havası, bir zemin ve bir vurgu rengi, iki yazı tipi, ilk ekranı tek başına taşıyan şey, bu işletmeye özel tek akılda kalıcı fikir.
+- Beğendiğim sitenin havasını al; yazısını, logosunu, fotoğrafını ve birebir düzenini alma.
+- Google Fonts&#x27;tan karakterli bir başlık yazı tipi seç, Inter, Roboto ve Poppins kullanma. ğ, ş, ı, İ harfleri olan bir yazı tipi olsun.
+- Mor-mavi geçiş, ortalanmış başlık altında üç eşit kart, her yerde yuvarlak köşeli kutu, emoji simge, başlık üstünde küçük büyük harfli etiket yok.
+- Başlık çok büyük ve kısa olsun. Her bölümün düzeni ötekinden farklı olsun: biri dev yazı, biri yan yana, biri fiyat listesi, biri tek büyük görsel gibi. Bilgi azsa 4-5 bölüm yeter; aynı bilgiyi tekrar edip uzatma. En az iki bölümde kendi çizdiğin, o işe özel büyük bir SVG görsel olsun.
+- Yazılar bu işletmeye özel ve somut olsun. &quot;Kaliteli hizmet&quot;, &quot;hayallerinizi gerçeğe dönüştürüyoruz&quot; gibi herkesin yazdığı cümle yok.
+- Yorum, puan, müşteri sayısı, ödül, fiyat, adres, telefon uydurma. Vermediğim bilginin bölümünü hiç koyma, köşeli parantezli boşluk bırakma.
+- Fotoğrafım yoksa rastgele fotoğraf linki koyma; siteyi yazı, renk ve şekille taşı. Fotoğraf verdiysem dosyaların adını söyle, HTML ile aynı klasöre koymamı iste.
+- Telefon linki tel:, WhatsApp linki https://wa.me/90 ile başlasın. Çalışmayan form ve boşa giden link koyma.
+- Telefonda da kusursuz dursun: yana taşma yok, yazı en az 16 piksel, düğmeler parmakla basılacak boyda.
+
+HAREKET. &lt;/body&gt; öncesine şunları koy: https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js , aynı adreste ScrollTrigger.min.js ve SplitText.min.js.
+- Büyük başlıklar kaydırdıkça satır satır alttan açılsın (SplitText, mask: &quot;lines&quot;, document.fonts.ready sonrası). Maske ş, ğ, İ harflerini kesmesin: stile .satir-mask{padding:.22em .06em .26em;margin:-.22em -.06em -.26em} ekle ve SplitText&#x27;e linesClass: &quot;satir&quot; ver.
+- En az iki görsel ya da büyük şekil sayfadan farklı hızda aksın (ScrollTrigger, scrub); kayarken hiçbir yazının üstüne binmesin, telefonda kaymayı küçült.
+- Gizleme işini yalnız betik yapsın: betik çalışmazsa ya da cihazda hareket kapalıysa (prefers-reduced-motion) bütün yazılar görünsün.
+
+ANİMASYON istersem açılış bölümünün arkasına şu kutuyu koy: &lt;div data-animasyon=&quot;AD&quot; data-renk=&quot;#MARKARENGI&quot; style=&quot;position:absolute;inset:0;z-index:0;background:#0b0b0b&quot;&gt;&lt;/div&gt; ve sayfanın sonuna &lt;script src=&quot;https://ibotoai.github.io/yapay-zeka-ekibi/site/animasyon/AD.js&quot;&gt;&lt;/script&gt;. Bölüm position:relative ve en az ekran boyunda, yazı z-index:1 olsun; yazının arkasını yarı saydam geçişle okunur yap. Koyu zeminli animasyonda yazı açık, geçiş koyu olur; açık zeminlide kutunun zemini #f4f4f4, yazı koyu, geçiş açık olur.
+Koyu zeminli adlar: alev (restoran, bar), altin-damar (kuyumcu, kuaför), altin-agac (mimar, doğa), yildiz-agi (yazılım, eğitim), gece-bulutu (müzik, etkinlik), ipek (güzellik, moda), kuzey-isigi (turizm, teknoloji), renk-seridi (ajans), cam-kure (sanat, teknoloji), isik-halkasi (tek ürün), isik-huzmesi (spor, oto), sivi-metal (moda, takı). Açık zeminli adlar: basamak (finans, danışman), isinlar (klinik, uygulama).
+
+TESLİM. Tek bir HTML dosyası ver: &lt;html lang=&quot;tr&quot;&gt;, sekme başlığı, kısa açıklama, CSS ve betik içinde. Dosya oluşturabiliyorsan dosya olarak ver; yoksa tek kod kutusunda ver ve bilgisayarda index.html adıyla kaydedip çift tıklamamı söyle. Vermeden önce kodu baştan sona bir kez oku; taşan, eksik kalan, boşa giden link varsa düzelt.
+Kodun dışında en çok dört kısa cümle yaz: siteyi nasıl açacağım; hangi havayı seçtiğin ya da beğendiğim siteden ne aldığın; hangi bilgi ya da fotoğraf gelirse daha iyi olacağı; sayfayı tarayıcıda göremediğin için bilgisayarla telefondan birer ekran görüntüsü atmamı istediğin. Görüntü gelince gördüğün kusurları düzelt. Hareketli arka plan sohbetin önizlemesinde çıkmazsa merak etmememi, indirdiğim dosyada çıkacağını söyle.
+</textarea>
+  </details>
+
+
+  <footer>
+    <p><a href="../">Ekibin tamamı</a> · <a href="https://github.com/ibotoai/yapay-zeka-ekibi">GitHub</a></p>
+    <p class="not">Ücretsiz. Bu sayfa veri toplamaz, çerez kullanmaz. Ajan kendi yapay zeka hesabında çalışır; site dosyaların bilgisayarında kalır. En iyi sonuç bilgisayarda, Claude Code ya da Codex ile çıkar: orada siteyi tarayıcıda açıp kontrol eder, Codex bunun için senden izin ister. Sohbet uygulamasında tek dosyalık site verir, kontrolü ekran görüntünle yapar. Beceriler kendi geliştiricilerine ait, yıldız sayıları 25 Aralık 2026&#x27;da GitHub&#x27;dan alındı.</p>
+  </footer>
+</main>
+<script>
+function kopyala(alan, dugme, durum, tamam) {
+  var yazi = alan.value;
+  function oldu() { dugme.textContent = tamam; dugme.classList.add('oldu'); if (durum) durum.textContent = 'Şimdi yapay zekanı açıp yapıştır.'; }
+  function elle() {
+    var kutu = alan.closest('details'); if (kutu) kutu.open = true;
+    alan.focus(); alan.select(); alan.setSelectionRange(0, yazi.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    if (ok) oldu(); else if (durum) durum.textContent = 'Kopyalanamadı. Yazı seçili, uzun basıp Kopyala de.';
+  }
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(yazi).then(oldu, elle);
+  } else { elle(); }
+}
+document.getElementById('kopyala').onclick = function () {
+  kopyala(document.getElementById('metin'), this, document.getElementById('durum'), 'Kopyalandı');
+};
+var kurDugme = document.getElementById('kurkopyala');
+if (kurDugme) kurDugme.onclick = function () {
+  kopyala(document.getElementById('kur'), this, null, 'Kopyalandı');
+};
+document.getElementById('ilkkopyala').onclick = function () { kopyala(document.getElementById('ilk'), this, null, 'Kopyalandı'); };
+</script>
+</body>
+</html>
