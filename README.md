@@ -22,6 +22,7 @@ Ajanların sayfası: https://ibotoai.github.io/yapay-zeka-ekibi/
 | 14 | Kasaba Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/kasaba/) | [kasaba](kasaba) |
 | 15 | Montaj Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/montaj/) | [montaj](montaj) |
 | 16 | Site Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/site/) | [site](site) |
+| 18 | İnternet Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/internet/) | [internet](internet) |
 
 ## Nasıl kurulur
 Ajanın sayfasını aç, "Ajanı kopyala"ya bas, ChatGPT, Gemini ya da Claude'da yeni sohbete yapıştır.

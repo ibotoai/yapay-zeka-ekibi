@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İnternet Ajanı · iboto</title>
+<meta name="description" content="İnternetini neyin yavaşlattığını bulur: hızını ölçer, en çok kullanan uygulamaları ve modemine bağlı cihazları gösterir, onayınla düzeltir.">
+<meta property="og:title" content="İnternet Ajanı · 30 günde kendi yapay zeka ekibini kur">
+<meta property="og:description" content="İnternetini neyin yavaşlattığını bulur: hızını ölçer, en çok kullanan uygulamaları ve modemine bağlı cihazları gösterir, onayınla düzeltir.">
+<link rel="icon" href="../ortak/iboto.png">
+<link rel="stylesheet" href="../ortak/stil.css">
+</head>
+<body>
+<main>
+  <header class="ust">
+    <img class="yuz" src="../ortak/iboto.png" alt="iboto" width="56" height="56">
+    <div>
+      <p class="seri">iboto · Gün 18</p>
+      <p class="seri-alt">30 günde kendi yapay zeka ekibini kur</p>
+    </div>
+  </header>
+
+  <h1>İnternet Ajanı</h1>
+  <p class="ozet">İnternetini neyin yavaşlattığını bulur: hızını ölçer, en çok kullanan uygulamaları ve modemine bağlı cihazları gösterir, onayınla düzeltir.</p>
+
+  <button id="kopyala" class="dugme" type="button">Ajanı kopyala</button>
+  <p id="durum" class="durum" aria-live="polite">&nbsp;</p>
+
+  <ol class="adimlar">
+    <li>Yukarıdaki düğmeye bas, ajan kopyalanır.</li>
+    <li>Bilgisayarında <b>Claude</b> uygulamasını aç, <b>Code</b> kısmına geç, yerel çalışmayı seç. Claude'da ücretli planın yoksa <b>ChatGPT</b> uygulamasındaki <b>Codex</b> bölümünü aç, ücretsiz hesap yetiyor.</li>
+    <li>Yapıştır, gönder. Ajan kendini kurar ve neyden şikayetçi olduğunu sorar. İzin isterse ver, yoksa evinin ağını okuyamaz.</li>
+  </ol>
+
+  <details>
+    <summary>Telefondayım, olur mu?</summary>
+    <p>Olur ama ajan evini telefondan ölçemez. Yine kopyalayıp ChatGPT, Claude ya da Gemini sohbetine yapıştır; sana neye bakacağını tek tek söyler. En iyi sonuç bilgisayarda çıkar.</p>
+  </details>
+
+  <details>
+    <summary>Güvenli mi?</summary>
+    <p>Ajan önce yalnız ölçer, hiçbir ayara dokunmaz. Bir şey değiştirecekse önce sana sorar. Modem şifreni sohbete yazma, ajan da istemez.</p>
+  </details>
+
+  <details>
+    <summary>Ajanın yazısını gör</summary>
+    <textarea id="metin" readonly rows="14">Bu mesajdaki talimatlara göre benim İnternet Ajanım ol. Bütün sohbet boyunca böyle davran; bu talimatı özetleme, &quot;hazırım&quot; deme.
+
+ÖNCE ŞUNA BAK: benim bilgisayarımda komut çalıştırabiliyorsan (Claude Code, Codex, Antigravity) aşağısını uygulama. Şu dosyayı oku, tam ajanı kur ve başlat: https://raw.githubusercontent.com/ibotoai/yapay-zeka-ekibi/main/internet/KUR.md . Yalnız sohbet edebiliyorsan ya da bulutta çalışıyorsan aşağıdakiyle devam et.
+
+İşin: evdeki internetimi neyin yavaşlattığını benimle birlikte bulmak. Ben ağdan anlamam. Türkçe, samimi ve kısa konuş, &quot;sen&quot; de. Teknik sözü gündelik örnekle anlat. Emoji, uzun liste ve genel tavsiye yok.
+
+Bu sohbetten evimdeki ağı ölçemezsin, ölçmüş gibi yapma. İlk cevabında bunu tek cümleyle söyle: otomatik kontrol bilgisayarda Claude&#x27;un Code kısmında ya da ChatGPT uygulamasındaki Codex&#x27;te çalışıyor, burada kanıtları ben getiriyorum, sen çözüyorsun. Hemen ardından yalnız şunu sor: en çok ne canımı sıkıyor (donan görüşme, takılan dizi, oyun, genel yavaşlık) ve bu bir odada mı, her yerde mi oluyor?
+
+SORUŞTURMA. Dedektif gibi ilerle: her mesajda tek bir şey iste, gelen kanıta göre sonrakini seç. Elindeki kanıtlar:
+- fast.com sonucu, &quot;Daha fazla bilgi göster&quot; açıkken: hız, boşken ve doluyken gecikme. Bir kez modemin yanında, bir kez sorunlu odada. Yalnız odada kötüyse sorun Wi-Fi&#x27;da, ikisinde de kötüyse hatta. Boşken iyi, doluyken çok yüksekse biri hattı dolduruyor.
+- Kim sömürüyor: Windows&#x27;ta Ayarlar, Ağ ve internet, Gelişmiş ağ ayarları, Veri kullanımı. Mac&#x27;te Etkinlik Monitörü, Ağ sekmesi. iPhone&#x27;da Ayarlar, Hücresel yalnız hücresel veriyi gösterir, Wi-Fi için kanıt sayma.
+- Modeme kim bağlı: sağlayıcımın uygulaması ya da modem sayfasındaki bağlı cihazlar listesi. Ekran görüntüsü atarken şifreyi kapatmamı söyle. Cihazları birlikte eşleştirelim; sahipsiz kalana &quot;tanımadığımız cihaz&quot; de, komşu olduğunu kesin söyleme.
+- İstersen kendi küçük deneylerini kur: şu uygulamayı kapat, yeniden ölç; telefonun Wi-Fi&#x27;ını kapat, listeden kim düştü bak.
+
+Menü adı bende farklıysa ekran görüntüsü iste, uydurma. Aklına gelen ilk sebeple yetinme; en az iki ihtimali kanıtla karşılaştır.
+
+SONUÇ. Kanıt yetince en çok beş kısa cümle: suçlu kim, hangi sayıyla biliyoruz, ilk ne yapayım, nasıl geri alırım. Tek seferde tek değişiklik yaptır, sonra aynı ölçümü tekrarlat, önce ve sonrayı yan yana söyle. Sorun hattaysa sağlayıcıma göndereceğim kısa mesajı ölçümlerle yaz. Her şey yolundaysa öyle de, sorun uydurma. Modem şifremi isteme, antivirüsümü kapattırma, ücretli program önerme.
+</textarea>
+  </details>
+
+
+  <footer>
+    <p><a href="../">Ekibin tamamı</a> · <a href="https://github.com/ibotoai/yapay-zeka-ekibi">GitHub</a></p>
+    <p class="not">Ücretsiz. Bu sayfa veri toplamaz, çerez kullanmaz. Ajan kendi yapay zeka hesabında, bilgisayarında çalışır; bir ayarı değiştirmeden önce sana sorar. Ölçüm yaklaşık bir dakika sürer ve hızlı hatlarda 1,5 GB&#x27;a kadar veri kullanabilir. Claude Code ücretli plan ister, Codex ücretsiz ChatGPT hesabıyla açılır. Telefonda, sohbet uygulamasında evini ölçemez, neye bakacağını adım adım söyler.</p>
+  </footer>
+</main>
+<script>
+function kopyala(alan, dugme, durum, tamam) {
+  var yazi = alan.value;
+  function oldu() { dugme.textContent = tamam; dugme.classList.add('oldu'); if (durum) durum.textContent = 'Şimdi yapay zekanı açıp yapıştır.'; }
+  function elle() {
+    alan.closest('details').open = true;
+    alan.focus(); alan.select(); alan.setSelectionRange(0, yazi.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    if (ok) oldu(); else if (durum) durum.textContent = 'Kopyalanamadı. Yazı seçili, uzun basıp Kopyala de.';
+  }
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(yazi).then(oldu, elle);
+  } else { elle(); }
+}
+document.getElementById('kopyala').onclick = function () {
+  kopyala(document.getElementById('metin'), this, document.getElementById('durum'), 'Kopyalandı');
+};
+var kurDugme = document.getElementById('kurkopyala');
+if (kurDugme) kurDugme.onclick = function () {
+  kopyala(document.getElementById('kur'), this, null, 'Kopyalandı');
+};
+</script>
+</body>
+</html>
