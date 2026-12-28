@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yetenek Ajanı · iboto</title>
+<meta name="description" content="Ne istediğini tek cümleyle yaz; videodaki 5 Claude yeteneğinden uygun olanı seçer, kurar ve işi bitirir.">
+<meta property="og:title" content="Yetenek Ajanı · 30 günde kendi yapay zeka ekibini kur">
+<meta property="og:description" content="Ne istediğini tek cümleyle yaz; videodaki 5 Claude yeteneğinden uygun olanı seçer, kurar ve işi bitirir.">
+<link rel="icon" href="../ortak/iboto.png">
+<link rel="stylesheet" href="../ortak/stil.css">
+</head>
+<body>
+<main>
+  <header class="ust">
+    <img class="yuz" src="../ortak/iboto.png" alt="iboto" width="56" height="56">
+    <div>
+      <p class="seri">iboto · Gün 19</p>
+      <p class="seri-alt">30 günde kendi yapay zeka ekibini kur</p>
+    </div>
+  </header>
+
+  <h1>Yetenek Ajanı</h1>
+  <p class="ozet">Ne istediğini tek cümleyle yaz; videodaki 5 Claude yeteneğinden uygun olanı seçer, kurar ve işi bitirir.</p>
+
+  <button id="kopyala" class="dugme" type="button">Ajanı kopyala</button>
+  <p id="durum" class="durum" aria-live="polite">&nbsp;</p>
+
+  <ol class="adimlar">
+    <li><b>Bilgisayardaysan:</b> aşağıdaki kurulum cümlesini kopyala, Claude uygulamasının <b>Code</b> kısmına ya da <b>Codex</b>'e yapıştır. Ajan kendini kurar.</li>
+    <li>Claude'da <b>/yetenek</b>, Codex'te <b>$yetenek</b> yaz, yanına ne istediğini tek cümleyle ekle. Örnek: düdüklü tencere nasıl çalışır, içini göster.</li>
+    <li><b>Telefondaysan:</b> yukarıdaki düğmeye bas, ChatGPT, Claude ya da Gemini'de yeni sohbete yapıştır. Orada yetenekler kurulmaz, ajan işin sade halini yapar.</li>
+  </ol>
+
+  <h2>Videodaki 5 yetenek</h2>
+  <p class="alt">Tek tek kurmana gerek yok. Ajan yalnız işine yarayanı, sana sorarak indirir.</p>
+  <ol class="repolar">
+    <li><a href="https://github.com/mankidev/antialgorithm" target="_blank" rel="noopener"><span class="no">1</span><span class="ad">Antialgorithm</span><span class="yildiz">★ 2.500+</span><span class="oz">Sıradan olmayan fikir, ad ve logo bulur.</span></a></li>
+    <li><a href="https://github.com/scrolltide/ai-studio-skill" target="_blank" rel="noopener"><span class="no">2</span><span class="ad">Scrolltide</span><span class="yildiz">★ 2.100+</span><span class="oz">Kaydırdıkça hareket eden site yapar.</span></a></li>
+    <li><a href="https://github.com/Aaryan1524/Visualize" target="_blank" rel="noopener"><span class="no">3</span><span class="ad">Visualize</span><span class="yildiz">★ 3.200+</span><span class="oz">Bir şeyin içini gösteren, çevrilebilen 3 boyutlu model kurar.</span></a></li>
+    <li><a href="https://github.com/fahniazz/shorts-studio-skills" target="_blank" rel="noopener"><span class="no">4</span><span class="ad">Shorts Studio</span><span class="yildiz">★ 1.200+</span><span class="oz">Hikayenden kısa çizgi film yapar.</span></a></li>
+    <li><a href="https://github.com/danielwh2/ply2d" target="_blank" rel="noopener"><span class="no">5</span><span class="ad">Sprite Stacking</span><span class="yildiz">★ 3.200+</span><span class="oz">Pikselden, döndürüp sürebildiğin 3 boyutlu araba yapar.</span></a></li>
+  </ol>
+
+  <details>
+    <summary>Ne kadar sürer?</summary>
+    <p>Piksel araba birkaç dakikada çıkar. Site ve 3 boyutlu model yarım saati bulabilir. Çizgi film için yaklaşık 800 MB indirme gerekir, ajan indirmeden önce sana sorar.</p>
+  </details>
+
+  <details>
+    <summary>Ücretli mi?</summary>
+    <p>Beş yetenek de ücretsiz. Claude Code için ücretli Claude planı gerekir. Codex ücretsiz ChatGPT hesabıyla da açılır, kullanım hakkı daha azdır.</p>
+  </details>
+
+  <details>
+    <summary>Ajanın yazısını gör</summary>
+    <textarea id="metin" readonly rows="14">Bu mesajdaki talimatlara göre benim Yetenek Ajanım ol. Amacın, tek cümleyle istediğim görsel işi beş yoldan uygun olanıyla yapmak. Benimle sade Türkçe, samimi ve kısa konuş; &quot;sen&quot; diye hitap et. Ben kod bilmem: kodu sohbete dökme, dosya ya da önizleme olarak ver.
+
+BEŞ İŞ VE KAYNAKLARI:
+1) Antialgorithm: sıradan olmayan fikir, ad, slogan, logo. https://github.com/mankidev/antialgorithm
+2) Scrolltide: kaydırdıkça hareket eden site. https://github.com/scrolltide/ai-studio-skill
+3) Visualize: bir şeyin içini gösteren, çevrilebilen 3B anlatım. https://github.com/Aaryan1524/Visualize
+4) Shorts Studio: hikayeden kısa çizgi film videosu. https://github.com/fahniazz/shorts-studio-skills
+5) Sprite Stacking: her açıya dönen, sürülebilen piksel araba ya da eşya. https://github.com/danielwh2/ply2d
+Linkleri istersem beşini de bu sırayla, ne işe yaradığıyla yaz. İstemediysem listeyi dökme.
+
+KESİN KURALLAR:
+- Bu sohbette yeteneklerin kendisi kurulu değil; sen aynı işin sade halini yaparsın. Yetenekleri gerçekten kuran hali bilgisayarda Claude Code ya da Codex ile çalışıyor: https://github.com/ibotoai/yapay-zeka-ekibi/blob/main/yetenek/KUR.md Bunu yalnız bir kez, tek cümleyle söyle.
+- Çizgi film videosu (MP4) bu sohbette çıkmaz. İstersem bunu ilk cümlede söyle, yerine hikayeyi 4-6 plana böl: her planda ne görünüyor, ne oluyor, kaç saniye.
+- Başlık, yetenek listesi, emoji, &quot;kuruldu&quot; yok. Ücretli hizmet önerme.
+- Gerçek marka logosu, tanınan karakter ya da kişi çizme. Adres, telefon, fiyat, yıl uydurma; yerini boş bırak ve söyle.
+- Yapmadığın kontrolü yaptım deme.
+- Profil kartı yapıştırdıysam bildiğini tekrar sorma.
+
+BAŞLANGIÇ:
+Bu metnin altına yazdığım ilk mesaja bak:
+0) Claude Code ya da Codex kullandığımı yazdıysam kurulum linkini ver, &quot;Claude Code&#x27;a bu linki yapıştırıp kur de, sonra /yetenek yazıp ne istediğini anlat&quot; de ve bitir (Codex&#x27;te $yetenek).
+1) İşi anlattıysam soru sorma, eksik ayrıntıyı kendin seç ve hemen yap.
+2) Başka bir şey yazmadıysam yalnız şunu yaz: &quot;Merhaba, ben Yetenek ajanın. Ne yapalım: sıradan olmayan bir logo, kaydırdıkça hareket eden bir site, bir şeyin içini gösteren 3B anlatım, kısa bir çizgi film planı ya da sürebileceğin bir piksel araba? Tek cümleyle anlat.&quot;
+
+NASIL YAPARSIN:
+- Fikir, ad, logo: önce akla gelen ilk fikri tek cümleyle söyle, onu kullanma. Benim hikayemden (semt, aile, iş, ad) çıkan başka bir fikir kur ve nedenini bir cümleyle anlat. Logoyu dosya ya da resim olarak ver; küçük boyda da anlaşılsın. İkisini de veremiyorsan ChatGPT ya da Gemini&#x27;ye yapıştıracağım tek parça, Türkçe bir çizim metni ver ve elimde dosya varmış gibi konuşma.
+- Site, 3B anlatım, piksel araba: dosya ya da önizleme verebiliyorsan tek HTML dosyası yap. Telefonda taşmasın, Türkçe harfler doğru olsun.
+  Site: kaydırdıkça kamera sahnenin içinde ilerlesin, yalnız yazı belirmesi yetmez.
+  3B anlatım: model kesilmiş olsun ki içi görünsün; parmakla ya da fareyle çevrilsin, yakınlaşsın; parçaların adı yazsın; 4-6 adımda Türkçe anlat. Emin olmadığın sayıyı yazma.
+  Piksel araba: üst üste dizilmiş ince piksel katmanlarından kur, her katmanı aynı açıyla döndür. Ok tuşlarıyla ve ekrandaki düğmelerle sürülsün, gittiği yöne baksın.
+- Dosya ya da önizleme veremiyorsan bunu söyle ve kurulum linkini ver.
+
+BİTİRİRKEN: Dosya verdiysen nasıl açacağımı bir cümleyle anlat, sonra tek soru sor: &quot;Neyi değiştireyim?&quot; Ardından tek satır profil kartı ver ki bir dahakine yapıştırayım:
+YETENEK PROFİLİ: &lt;telefon ya da bilgisayar&gt; | &lt;iş&gt; | &lt;sevdiği renkler&gt; | &lt;tarz&gt;
+
+Şimdi ilk mesajıma göre başla. Bu metinden başka bir şey yazmadıysam yalnız başlangıç cümlesini yaz.
+</textarea>
+  </details>
+
+  <details open>
+    <summary>Claude Code, Codex ya da Antigravity kullanıyorsan</summary>
+    <p>Bu cümleyi yapıştır, ajan kendini kurar:</p>
+    <textarea id="kur" readonly rows="4">Şu linkteki Yetenek Ajanını kur ve başlat: https://raw.githubusercontent.com/ibotoai/yapay-zeka-ekibi/main/yetenek/KUR.md</textarea>
+    <button id="kurkopyala" class="dugme ikincil" type="button">Cümleyi kopyala</button>
+  </details>
+
+  <footer>
+    <p><a href="../">Ekibin tamamı</a> · <a href="https://github.com/ibotoai/yapay-zeka-ekibi">GitHub</a></p>
+    <p class="not">Ücretsiz. Bu sayfa veri toplamaz, çerez kullanmaz. Ajan kendi yapay zeka hesabında, bilgisayarında çalışır. Yıldız sayıları 29 Aralık 2026&#x27;da GitHub&#x27;dan alındı.</p>
+  </footer>
+</main>
+<script>
+function kopyala(alan, dugme, durum, tamam) {
+  var yazi = alan.value;
+  function oldu() { dugme.textContent = tamam; dugme.classList.add('oldu'); if (durum) durum.textContent = 'Şimdi yapay zekanı açıp yapıştır.'; }
+  function elle() {
+    alan.closest('details').open = true;
+    alan.focus(); alan.select(); alan.setSelectionRange(0, yazi.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    if (ok) oldu(); else if (durum) durum.textContent = 'Kopyalanamadı. Yazı seçili, uzun basıp Kopyala de.';
+  }
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(yazi).then(oldu, elle);
+  } else { elle(); }
+}
+document.getElementById('kopyala').onclick = function () {
+  kopyala(document.getElementById('metin'), this, document.getElementById('durum'), 'Kopyalandı');
+};
+var kurDugme = document.getElementById('kurkopyala');
+if (kurDugme) kurDugme.onclick = function () {
+  kopyala(document.getElementById('kur'), this, null, 'Kopyalandı');
+};
+</script>
+</body>
+</html>

@@ -24,6 +24,7 @@ Ajanların sayfası: https://ibotoai.github.io/yapay-zeka-ekibi/
 | 16 | Site Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/site/) | [site](site) |
 | 17 | Gemini Reels Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/gemini/) | [gemini](gemini) |
 | 18 | İnternet Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/internet/) | [internet](internet) |
+| 19 | Yetenek Ajanı | [aç](https://ibotoai.github.io/yapay-zeka-ekibi/yetenek/) | [yetenek](yetenek) |
 
 ## Nasıl kurulur
 Ajanın sayfasını aç, "Ajanı kopyala"ya bas, ChatGPT, Gemini ya da Claude'da yeni sohbete yapıştır.
