@@ -51,6 +51,7 @@ h1 {
 .adimlar { margin: 0 0 1.8rem; padding-left: 1.4rem; }
 .adimlar li { margin-bottom: .7rem; padding-left: .2rem; }
 .adimlar li::marker { color: var(--turuncu); font-weight: 700; }
+.adimlar li > a, details a { color: var(--turuncu); }
 .araclar { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .5rem; }
 .araclar a {
   color: var(--yazi); text-decoration: none;
