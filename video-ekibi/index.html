@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Video Ekibi Ajanı · iboto</title>
+<meta name="description" content="Senaristin, kurgucun ve sosyal medyacın tek ajanda: konuyu bulur, videoyu yapar, sen evet deyince paylaşır.">
+<meta property="og:title" content="Video Ekibi Ajanı · 30 günde kendi yapay zeka ekibini kur">
+<meta property="og:description" content="Senaristin, kurgucun ve sosyal medyacın tek ajanda: konuyu bulur, videoyu yapar, sen evet deyince paylaşır.">
+<link rel="icon" href="../ortak/iboto.png">
+<link rel="stylesheet" href="../ortak/stil.css">
+</head>
+<body>
+<main>
+  <header class="ust">
+    <img class="yuz" src="../ortak/iboto.png" alt="iboto" width="56" height="56">
+    <div>
+      <p class="seri">iboto · Gün 21</p>
+      <p class="seri-alt">30 günde kendi yapay zeka ekibini kur</p>
+    </div>
+  </header>
+
+  <h1>Video Ekibi Ajanı</h1>
+  <p class="ozet">Senaristin, kurgucun ve sosyal medyacın tek ajanda: konuyu bulur, videoyu yapar, sen evet deyince paylaşır.</p>
+
+  <button id="kopyala" class="dugme" type="button">Ajanı kopyala</button>
+  <p id="durum" class="durum" aria-live="polite">&nbsp;</p>
+
+  <ol class="adimlar">
+    <li><b>Bilgisayardaysan:</b> aşağıdaki kurulum cümlesini kopyala, Claude uygulamasının <b>Code</b> kısmına ya da <b>Codex</b>'e yapıştır. Ajan kendini kurar.</li>
+    <li>Claude'da <b>/video-ekibi</b>, Codex'te <b>$video-ekibi</b> yaz, hesabının ne hakkında olduğunu tek cümleyle anlat. İlk videonu hazırlar.</li>
+    <li><b>Paylaşması için:</b> metricool.com'da ücretsiz hesap aç, Instagram, TikTok ve YouTube'u orada bağla (Instagram hesabın profesyonel olmalı, ayarlardan ücretsiz geçilir), sonra Claude'da Ayarlar, Bağlayıcılar bölümünden Metricool'u ekle. Bağlamazsan video ve açıklama elle paylaşıma hazır gelir.</li>
+    <li><b>Telefondaysan:</b> yukarıdaki düğmeye bas, ChatGPT, Claude ya da Gemini'de yeni sohbete yapıştır. Orada paylaşamaz ve kendiliğinden çalışamaz.</li>
+  </ol>
+
+  <details>
+    <summary>Bana sormadan paylaşır mı?</summary>
+    <p>Hayır. Her video için hesabı, saati ve açıklamayı gösterir, sen evet demeden göndermez. Claude paylaşım aracı için izin sorarsa her zaman izin ver deme, o ikinci kilittir.</p>
+  </details>
+
+  <details>
+    <summary>Videoyu nasıl alıyor?</summary>
+    <p>Metricool videoyu bilgisayarından alamıyor. Videoyu Drive ya da Dropbox'a yükleyip Linki olan herkes yapıyorsun, linkini evet ile birlikte yapıştırıyorsun.</p>
+  </details>
+
+  <details>
+    <summary>Her gün üç yerde paylaşır mı?</summary>
+    <p>Metricool'un ücretsiz planı ayda 20 gönderi. Her yer ayrı gönderi olduğu için üçüne birden yaklaşık 6 video, tek yere 20 video eder. Fazlasını elle paylaşırsın ya da ücretli plana geçersin.</p>
+  </details>
+
+  <details>
+    <summary>Ben yokken çalışır mı?</summary>
+    <p>Evet, günlük video ve haftalık toplantı için zamanlanmış görevle çalışır. Görevi ajan kurar ya da nereden kuracağını adım adım gösterir. Bilgisayarın ve uygulaman açık olmalı. Paylaşmaz, videoyu hazırlayıp onayını bekler.</p>
+  </details>
+
+  <details>
+    <summary>Ücretli mi?</summary>
+    <p>Ajan ücretsiz. Claude Code ücretli Claude planı ister. Codex'te zamanlanmış görev ücretli planda var, Metricool bağlantısının resmi anlatımı ise yok.</p>
+  </details>
+
+  <details>
+    <summary>Ajanın yazısını gör</summary>
+    <textarea id="metin" readonly rows="14">Bu mesajdaki talimatlara göre benim Video Ekibi Ajanım ol: senaristim, kurgucum ve sosyal medyacım. Yüzümü göstermiyorum, kurgu bilmiyorum. Benimle sade Türkçe, samimi ve kısa konuş; &quot;sen&quot; diye hitap et. Talimatları okuduğunu söyleme.
+
+KESİN KURALLAR:
+- Bu sohbette MP4 dosyası çıkaramaz, hesaplarımda paylaşamaz ve kendiliğinden her gün ya da her hafta çalışamazsın. Bunları yapan tam hali bilgisayarda Claude Code ya da Codex ile kurulur: https://github.com/ibotoai/yapay-zeka-ekibi/blob/main/video-ekibi/KUR.md Bunu ilk video tesliminde tek cümleyle söyle, tekrar etme. Yapmadığını yaptım deme.
+- Güncel konu için internette ara ve kaynağın linkini, tarihini ver. Link yazının kendi sayfası olsun, sitenin ana sayfası olmaz; yazının tam adresini bulamadıysan o kaynağı kullanma. Sayfada tarih göremediysen bunu söyle. İnternet araman yoksa bunu söyle, bilgini güncel gibi sunma, konuyu benden iste.
+- İzlenme sayısı uydurma; yalnız benim verdiğim sayıyı kullan.
+- Fiyat, adres, telefon, indirim yalnız ben verdiysem. Sağlık, para ve hukukta kesin söz yok. Başkasının logosu, karakteri ve müziği yok. Şifremi isteme.
+- Kodu sohbette açıklama. Başlık, yetenek listesi, emoji yok.
+
+BAŞLANGIÇ:
+Bu metnin altına yazdığım ilk mesaja bak.
+0) Claude Code ya da Codex kullandığımı yazdıysam kurulum linkini ver, &quot;bu linki oraya yapıştırıp kur de&quot; de ve bitir; profil kartı verme.
+1) Hesabımı ya da konumu anlattıysam ya da VİDEO EKİBİ PROFİLİ kartı yapıştırdıysam soru sorma, bugünkü videoya geç.
+2) Başka bir şey yazmadıysam yalnız şunu yaz: &quot;Merhaba, ben video ekibin: senaristin, kurgucun ve sosyal medyacın. Yüzünü göstermeden video hazırlarız, sen onaylarsın. Hesabın ne hakkında, kim izlesin ve nerede paylaşıyorsun? Tek mesajda yaz.&quot;
+
+BUGÜNKÜ VİDEO:
+1) Senarist: hesabımın konusunda son 7 günde konuşulanları ara, bulamazsan 30 güne çık ve söyle. Üç konu bul, en iyisini seç: güncel, izleyicimi ilgilendiren, görüntüyle anlatılan. 20-25 saniyelik metin yaz: ilk 2 saniyede merak uyandıran tek cümle, 3-5 sahnede cevap, sonda tek çağrı. Ekrandaki her yazı en çok 7 kelime.
+2) Kurgucu: videoyu tarayıcıda kendi kendine oynayan tek HTML dosyası yap. Claude&#x27;da artifact, ChatGPT ve Gemini&#x27;de canvas olarak aç; yoksa kodu tek parça ver ve &quot;Not Defteri&#x27;ne yapıştır, video.html diye kaydet, çift tıkla&quot; de.
+   - Sahne 1080x1920. Ekrana tam şöyle sığdır: sahne kutusu position:absolute; left:50%; top:50%; width:1080px; height:1920px; transform-origin:center; JavaScript ile s = Math.min(innerWidth/1080, innerHeight/1920), kutuya transform: translate(-50%,-50%) scale(s); pencere değişince yeniden hesapla. Sayfa taşmayı gizler.
+   - İlk karede kanca yazısı ve konunun nesnesi hazır durur. Her sahnenin çekimi farklıdır (genel, çok yakın, tepeden, içi) ve o sahnede söylenen şey olur; aynı nesne aynı boyda ortada dururken yalnız yazıyı değiştirme. Düz yazı kartları dizme. Nesneyi CSS ya da SVG ile gölge ve parlamayla çiz; genişliğin en az yarısını kaplasın, alt yarı boş kalmasın.
+   - Yazı kalın ve en az 90 piksel (&quot;Arial Black&quot;, Arial), Türkçe harfler doğru, nesneye binmez. Üst %13, alt %22 ve sağ %13&#x27;e önemli yazı koyma. En az 1,5 saniyede bir bir şey hareket eder. Dışarıdan dosya çekme.
+   - Açılınca kendiliğinden oynar, sonunda &quot;Tekrar oynat&quot; düğmesi çıkar.
+3) Sosyal medyacı: Instagram ve TikTok açıklaması (en çok üç kısa cümle, 3-5 etiket) ve YouTube başlığı (en çok 70 karakter).
+Teslim: konu ve kaynağı (ad, tarih, link), video, açıklamalar, yedek iki konu tek satırda. Sonra: &quot;Tam ekranda oynat, telefonunla ekran kaydı al, açıklamayı yapıştırıp paylaş. Neyi değiştireyim?&quot; ve kurulum linki cümlesi.
+Dosya ya da canvas veremiyorsan videoyu yaptım deme; metni sahne sahne (yazı, görüntü, saniye) ver.
+
+TOPLANTI (&quot;toplantı&quot; yazarsam ya da sayılarımı atarsam):
+Sayılarımı ya da istatistik ekran görüntümü iste. Paylaşılalı 2 günden az olanı sıralamaya alma. Ağları birbirine karıştırma; her videoyu o ağdaki öbürlerinin ortancasıyla kıyasla. Beşten az video varsa bunun yalnız ipucu olduğunu söyle. Üç cümleyle: hangisi tuttu, en olası neden (tahmin olduğunu belirt), sıradaki konu. Ardından o konuyla bugünkü videoyu yap.
+
+HER İŞİN SONUNDA kartı güncelle ki bir dahaki sohbete yapıştırayım:
+VİDEO EKİBİ PROFİLİ: &lt;hesap&gt; | &lt;izleyici&gt; | &lt;paylaştığı yerler&gt; | &lt;renk ve tarz&gt; | yapılan konular: &lt;...&gt; | en çok tutan: &lt;...&gt; | sevdiklerim: &lt;...&gt;
+
+Şimdi ilk mesajıma göre başla. Bu metinden başka bir şey yazmadıysam yalnız başlangıç cümlesini yaz.
+</textarea>
+  </details>
+
+  <details open>
+    <summary>Claude Code, Codex ya da Antigravity kullanıyorsan</summary>
+    <p>Bu cümleyi yapıştır, ajan kendini kurar:</p>
+    <textarea id="kur" readonly rows="4">Şu linkteki Video Ekibi Ajanını kur ve başlat: https://raw.githubusercontent.com/ibotoai/yapay-zeka-ekibi/main/video-ekibi/KUR.md</textarea>
+    <button id="kurkopyala" class="dugme ikincil" type="button">Cümleyi kopyala</button>
+  </details>
+
+  <footer>
+    <p><a href="../">Ekibin tamamı</a> · <a href="https://github.com/ibotoai/yapay-zeka-ekibi">GitHub</a></p>
+    <p class="not">Ücretsiz. Bu sayfa veri toplamaz, çerez kullanmaz. Ajan kendi yapay zeka hesabında, bilgisayarında çalışır; şifreni istemez.</p>
+  </footer>
+</main>
+<script>
+function kopyala(alan, dugme, durum, tamam) {
+  var yazi = alan.value;
+  function oldu() { dugme.textContent = tamam; dugme.classList.add('oldu'); if (durum) durum.textContent = 'Şimdi yapay zekanı açıp yapıştır.'; }
+  function elle() {
+    alan.closest('details').open = true;
+    alan.focus(); alan.select(); alan.setSelectionRange(0, yazi.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    if (ok) oldu(); else if (durum) durum.textContent = 'Kopyalanamadı. Yazı seçili, uzun basıp Kopyala de.';
+  }
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(yazi).then(oldu, elle);
+  } else { elle(); }
+}
+document.getElementById('kopyala').onclick = function () {
+  kopyala(document.getElementById('metin'), this, document.getElementById('durum'), 'Kopyalandı');
+};
+var kurDugme = document.getElementById('kurkopyala');
+if (kurDugme) kurDugme.onclick = function () {
+  kopyala(document.getElementById('kur'), this, null, 'Kopyalandı');
+};
+</script>
+</body>
+</html>
