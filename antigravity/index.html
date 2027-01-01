@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reels Motoru Ajanı · iboto</title>
+<meta name="description" content="Beğendiğin Reels&#x27;lerin tarzını öğrenir, tek cümlelik konundan animasyonlu, altyazılı ve seslendirmeli videonu bilgisayarında yapar.">
+<meta property="og:title" content="Reels Motoru Ajanı · 30 günde kendi yapay zeka ekibini kur">
+<meta property="og:description" content="Beğendiğin Reels&#x27;lerin tarzını öğrenir, tek cümlelik konundan animasyonlu, altyazılı ve seslendirmeli videonu bilgisayarında yapar.">
+<link rel="icon" href="../ortak/iboto.png">
+<link rel="stylesheet" href="../ortak/stil.css">
+</head>
+<body>
+<main>
+  <header class="ust">
+    <img class="yuz" src="../ortak/iboto.png" alt="iboto" width="56" height="56">
+    <div>
+      <p class="seri">iboto · Gün 22</p>
+      <p class="seri-alt">30 günde kendi yapay zeka ekibini kur</p>
+    </div>
+  </header>
+
+  <h1>Reels Motoru Ajanı</h1>
+  <p class="ozet">Beğendiğin Reels&#x27;lerin tarzını öğrenir, tek cümlelik konundan animasyonlu, altyazılı ve seslendirmeli videonu bilgisayarında yapar.</p>
+
+  <button id="kopyala" class="dugme" type="button">Ajanı kopyala</button>
+  <p id="durum" class="durum" aria-live="polite">&nbsp;</p>
+
+  <ol class="adimlar">
+    <li>Bilgisayarına <a href="https://antigravity.google/download" target="_blank" rel="noopener">Google Antigravity'yi</a> indir, Google hesabınla gir.</li>
+    <li>Boş bir klasör oluştur, adı Reels Stüdyom olsun. Antigravity'de yeni proje düğmesine bas, <b>Add Folder</b> ile bu klasörü seç.</li>
+    <li>Yukarıdaki düğmeye bas, mesajı Antigravity'ye yapıştır, gönder. Dört aracı ajan kurar; izin isterse onayla.</li>
+    <li>Kurulum bitince beğendiğin 2-3 Reels'i <b>Stil Örnekleri</b> klasörüne at, <b>stilimi öğren</b> yaz.</li>
+    <li>Konunu tek cümleyle yaz. Önizlemeyi izle, beğenmediğin yeri söyle, tamamsa <b>çıkar</b> yaz. Videon <b>Çıktı</b> klasörüne gelir.</li>
+  </ol>
+
+  <details>
+    <summary>Telefondan olur mu?</summary>
+    <p>Hayır. Videoyu bilgisayarın yapıyor, telefondaysan bu sayfayı bilgisayarında aç.</p>
+  </details>
+
+  <details>
+    <summary>Ücretli mi?</summary>
+    <p>Ajan ve kurduğu dört araç (HyperFrames, FFmpeg, Whisper, Edge TTS) ücretsiz. Antigravity'nin ücretsiz planında haftalık bir kullanım hakkı var; biterse yenilenince devam yaz, kaldığı yerden sürer.</p>
+  </details>
+
+  <details>
+    <summary>Reels&#x27;i nasıl eklerim?</summary>
+    <p>Instagram'da Reels'in Paylaş menüsünden İndir'e bas. İndirme kapalıysa telefonunla ekran kaydı al, bilgisayarına gönder, klasöre at.</p>
+  </details>
+
+  <details>
+    <summary>Kendi sesimle olur mu?</summary>
+    <p>Olur. Ses kaydını ya da konuştuğun videoyu Ham Video klasörüne at, kaydımı attım yaz. Atmazsan ajan hazır bir sesle seslendirir.</p>
+  </details>
+
+  <details>
+    <summary>Ne kadar yer kaplar?</summary>
+    <p>Kurulum yaklaşık 2 GB, hepsi açtığın klasörün içinde durur. İstemezsen klasörü silmen yeter. Ajan Windows'ta denendi, Mac'te henüz denenmedi.</p>
+  </details>
+
+  <details>
+    <summary>Ajanın yazısını gör</summary>
+    <textarea id="metin" readonly rows="14">Bu klasörü benim Reels stüdyom yap. Şu adresteki kurulum talimatını aç, baştan sona oku ve adım adım uygula:
+https://raw.githubusercontent.com/ibotoai/yapay-zeka-ekibi/main/antigravity/KUR.md
+
+Üç klasörü aç (Ham Video, Stil Örnekleri, Çıktı), HyperFrames, FFmpeg, Whisper ve Edge TTS&#x27;i kur. Ben kod bilmiyorum: komutları sen çalıştır, ben yalnız onaylayayım. Bitince bana sıradaki adımı tek cümleyle söyle.
+</textarea>
+  </details>
+
+
+  <footer>
+    <p><a href="../">Ekibin tamamı</a> · <a href="https://github.com/ibotoai/yapay-zeka-ekibi">GitHub</a></p>
+    <p class="not">Ücretsiz. Bu sayfa veri toplamaz, çerez kullanmaz. Ajan kendi Antigravity hesabında, bilgisayarında çalışır; şifreni istemez.</p>
+  </footer>
+</main>
+<script>
+function kopyala(alan, dugme, durum, tamam) {
+  var yazi = alan.value;
+  function oldu() { dugme.textContent = tamam; dugme.classList.add('oldu'); if (durum) durum.textContent = 'Şimdi Antigravity\'de klasörünü açıp yapıştır.'; }
+  function elle() {
+    alan.closest('details').open = true;
+    alan.focus(); alan.select(); alan.setSelectionRange(0, yazi.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    if (ok) oldu(); else if (durum) durum.textContent = 'Kopyalanamadı. Yazı seçili, uzun basıp Kopyala de.';
+  }
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(yazi).then(oldu, elle);
+  } else { elle(); }
+}
+document.getElementById('kopyala').onclick = function () {
+  kopyala(document.getElementById('metin'), this, document.getElementById('durum'), 'Kopyalandı');
+};
+var kurDugme = document.getElementById('kurkopyala');
+if (kurDugme) kurDugme.onclick = function () {
+  kopyala(document.getElementById('kur'), this, null, 'Kopyalandı');
+};
+</script>
+</body>
+</html>
