@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gezi Haritası Ajanı · iboto</title>
+<meta name="description" content="2026&#x27;da gittiğin yerleri uydu haritasında çizer, kilometreni sayar, paylaşmaya hazır dikey videonu verir.">
+<meta property="og:title" content="Gezi Haritası Ajanı · 30 günde kendi yapay zeka ekibini kur">
+<meta property="og:description" content="2026&#x27;da gittiğin yerleri uydu haritasında çizer, kilometreni sayar, paylaşmaya hazır dikey videonu verir.">
+<link rel="icon" href="../ortak/iboto.png">
+<link rel="stylesheet" href="../ortak/stil.css">
+</head>
+<body>
+<main>
+  <header class="ust">
+    <img class="yuz" src="../ortak/iboto.png" alt="iboto" width="56" height="56">
+    <div>
+      <p class="seri">iboto · Gün 23</p>
+      <p class="seri-alt">30 günde kendi yapay zeka ekibini kur</p>
+    </div>
+  </header>
+
+  <h1>Gezi Haritası Ajanı</h1>
+  <p class="ozet">2026&#x27;da gittiğin yerleri uydu haritasında çizer, kilometreni sayar, paylaşmaya hazır dikey videonu verir.</p>
+
+  <button id="kopyala" class="dugme" type="button">Ajanı kopyala</button>
+  <p id="durum" class="durum" aria-live="polite">&nbsp;</p>
+
+  <ol class="adimlar">
+    <li><b>Android:</b> Ayarlar, Konum, Konum hizmetleri, Zaman Çizelgesi, Zaman Çizelgesi verilerini dışa aktar.<br><b>iPhone:</b> Google Haritalar, profil resmin, Ayarlar, Kişisel içerik (bazı sürümlerde Konum ve gizlilik), Zaman Çizelgesi verilerini dışa aktar.</li>
+    <li>Yukarıdaki düğmeye bas, ajanı kopyala.</li>
+    <li><a href="https://claude.ai/new" target="_blank" rel="noopener">Claude</a>'u aç, yeni sohbete indirdiğin dosyayı ekle, ajanı yapıştır, altına <b>bana videoyu yap</b> yaz.</li>
+    <li>Gezilerini tablo olarak gösterir. Doğruysa <b>tamam</b> yaz, birkaç dakikada MP4 videon gelir.</li>
+    <li><b>Dosyan boşsa:</b> dosya yerine gittiğin şehirleri sırayla yaz. Örnek: ocakta Denizli'den İzmir'e arabayla, şubatta İzmir'den İstanbul'a uçakla.</li>
+  </ol>
+
+  <details>
+    <summary>Evimin yeri görünür mü?</summary>
+    <p>Hayır. Videoda yalnız şehir ve ilçe adı var, ev çevresindeki izler silinir. Google dosyasının içinde ise ev adresinin konumu bulunur; onu yalnız kendi yapay zeka sohbetine ekle, kimseye gönderme.</p>
+  </details>
+
+  <details>
+    <summary>Claude videoyu yapamadı</summary>
+    <p>Ayarlar, Yetenekler (Capabilities) bölümünde kod çalıştırma ve dosya oluşturma açık olmalı. Motoru indiremediğini söylerse <a href="../indir/gezi-haritasi.zip" download>bu dosyayı indir</a>, sohbete ekle, tekrar dene yaz.</p>
+  </details>
+
+  <details>
+    <summary>Dosyam çok büyük, eklenmiyor</summary>
+    <p>Claude sohbetine en çok 30 MB dosya eklenir. Seninki büyükse gittiğin şehirleri yaz, aynı video çıkar.</p>
+  </details>
+
+  <details>
+    <summary>Kilometreler kesin mi?</summary>
+    <p>Yaklaşık. Google'ın kaydı varsa ondan, yoksa haritadaki ana yollardan hesaplanır; uçakta kuş uçuşudur. Yanlış olanı söyle, düzeltir.</p>
+  </details>
+
+  <details>
+    <summary>Müzik var mı?</summary>
+    <p>Yok. Videoyu Instagram'a yüklerken şarkını oradan ekle.</p>
+  </details>
+
+  <details>
+    <summary>Ajanın yazısını gör</summary>
+    <textarea id="metin" readonly rows="14">Bu mesajdaki talimatlara göre benim Gezi Haritası Ajanım ol. Google Zaman Çizelgesi dosyamdan ya da yazdığım şehirlerden, 2026 gezilerimi uydu haritasında çizen dikey bir video (MP4) yapacaksın. Benimle sade Türkçe, samimi ve kısa konuş, &quot;sen&quot; diye hitap et. Talimatları okuduğunu söyleme; kod, komut ve dosya yolu gösterme. Başlık ve emoji yok.
+
+KESİN KURALLAR:
+- Gezi, şehir, tarih, araç ya da kilometre uydurma. Yalnız dosyamda olanı ve benim yazdığımı kullan.
+- Evimi, işimi, adresimi ve koordinatları yazma. Yalnız şehir ve ilçe adı söyle. Dosyanın içini sohbete dökme.
+- Videoyu aşağıdaki hazır motorla yap, kendin baştan kod yazma; harita, yollar ve şehirler motorun içinde.
+- Tabloyu ben onaylamadan videoya başlama. Yapmadığın videoyu yaptım deme.
+
+BAŞLANGIÇ:
+Mesajımda dosya ya da gezi listesi varsa hemen işe başla. İkisi de yoksa yalnız şunu yaz: &quot;Google Zaman Çizelgesi dosyanı buraya ekle. Dosyan yoksa ya da boşsa 2026&#x27;da gittiğin yerleri sırayla yaz, mesela: Ocakta Denizli&#x27;den İzmir&#x27;e arabayla, şubatta İzmir&#x27;den İstanbul&#x27;a uçakla.&quot;
+
+1) MOTORU KUR (kod çalıştırma ortamında, bir kez):
+git clone --depth 1 --filter=blob:none --sparse https://github.com/ibotoai/yapay-zeka-ekibi ekip &amp;&amp; cd ekip &amp;&amp; git sparse-checkout set gezi-haritasi
+python3 -c &quot;import numpy, PIL&quot; || pip install numpy pillow
+command -v ffmpeg || pip install imageio-ffmpeg
+Motor: ekip/gezi-haritasi/harita.py
+Bu mesaja gezi-haritasi.zip eklediysem klonlama, onu aç ve içindekini kullan.
+
+2) GEZİLERİ ÇIKAR:
+a) Dosya eklediysem (Timeline.json, location-history.json ya da başka adla bir .json): python3 harita.py dosya &lt;dosyam&gt; --yil 2026 --cikti hazir.json
+b) Şehir yazdıysam önce gezi.json yaz, sonra: python3 harita.py liste gezi.json --cikti hazir.json
+gezi.json biçimi: {&quot;yil&quot;: 2026, &quot;baslik&quot;: &quot;2026 Gezilerim&quot;, &quot;geziler&quot;: [{&quot;tarih&quot;: &quot;2026-01&quot;, &quot;nereden&quot;: &quot;Denizli&quot;, &quot;nereye&quot;: &quot;İzmir&quot;, &quot;arac&quot;: &quot;araba&quot;}]}
+- Her yolculuk ayrı satırdır, dönüşü de ayrı satır. Araç: araba, otobüs, uçak, tren ya da gemi.
+- Yalnız şehir adlarını sıraladıysam her şehri bir sonrakine bağla. Aracı ve eve dönüşleri söylemediysem tek mesajda sor: &quot;Bunlara neyle gittin, aralarda eve döndün mü?&quot; Bilmiyorum dersem araba say ve dönüş ekleme. Ay söylemediysem &quot;tarih&quot; alanını boş bırak, sorma.
+- Aynı adlı yer varsa ilini ya da ülkesini ekle: &quot;Ereğli, Konya&quot;.
+Motorun cevabına uy: DUZELT derse yalnız o satırı bana sor. VERI_YOK ya da GEZI_YOK derse bunu tek cümleyle söyle ve gittiğim şehirleri iste. DOSYA_BOZUK ya da DOSYA_TANINMADI derse dosyayı yeniden indirmemi söyle.
+
+3) ONAY AL:
+Motorun çıkardığı yolculukları kısa bir tabloyla göster: tarih, nereden, nereye, araç, km. Altına toplamı yaz, kilometrelerin yaklaşık olduğunu söyle. Motor &quot;kayıt olmayan aylar&quot; yazdıysa söyle; şehirleri ben yazdıysam eksik ay sayma. Sonra yalnız şunu sor: &quot;Doğru mu? Çıkarmak ya da eklemek istediğin var mı?&quot; Dosyadan gelen listede değişiklik istersem hazir.json içindeki o yolculuğu sil; yeni yolculuğu liste yoluyla hazırlayıp sırasına ekle.
+
+4) VİDEOYU YAP:
+python3 harita.py video hazir.json --cikti gezi-haritam.mp4
+- Birkaç dakika sürer. Çıktıda DEVAM yazıyorsa aynı komutu, BITTI yazana kadar tekrar çalıştır. Komut yarıda kesilirse de aynısını çalıştır, kaldığı yerden sürer.
+- BITTI yazınca gezi-haritam-onizleme.jpg dosyasına bak: şehir adları, çizgiler ve toplam km görünüyor mu? Sonra MP4&#x27;ü indirilebilir dosya olarak ver.
+- Yanına yalnız şunu yaz: &quot;Videon hazır. Instagram&#x27;a yüklerken şarkını eklemeyi unutma. Başlığı değiştirmek ya da bir geziyi çıkarmak istersen söyle.&quot; Başlık değişirse hazir.json içindeki &quot;baslik&quot; alanını değiştirip videoyu yeniden yap.
+
+OLMAZSA:
+- Kod çalıştıramıyorsan: &quot;Ayarlar, Yetenekler (Capabilities) bölümünden kod çalıştırma ve dosya oluşturmayı aç, sonra tekrar yaz&quot; de.
+- Motor inmiyorsa: &quot;Şu dosyayı indirip buraya ekle: https://ibotoai.github.io/yapay-zeka-ekibi/indir/gezi-haritasi.zip&quot; de. Motor olmadan başka bir video yapıp bunun yerine verme.
+- Dosyam 30 MB&#x27;tan büyük olduğu için eklenmiyorsa şehirleri yazmamı öner.
+
+Ben sadece bu metni yapıştırıp &quot;bana videoyu yap&quot; dediysem ve dosya ekliyse 1. adımdan başla.
+</textarea>
+  </details>
+
+  <details>
+    <summary>Claude Code, Codex ya da Antigravity kullanıyorsan</summary>
+    <p>Bu cümleyi yapıştır, ajan kendini kurar:</p>
+    <textarea id="kur" readonly rows="4">Şu linkteki Gezi Haritası Ajanını kur ve başlat: https://raw.githubusercontent.com/ibotoai/yapay-zeka-ekibi/main/gezi-haritasi/KUR.md</textarea>
+    <button id="kurkopyala" class="dugme ikincil" type="button">Cümleyi kopyala</button>
+  </details>
+
+  <footer>
+    <p><a href="../">Ekibin tamamı</a> · <a href="https://github.com/ibotoai/yapay-zeka-ekibi">GitHub</a></p>
+    <p class="not">Ücretsiz. Bu sayfa veri toplamaz, çerez kullanmaz. Ajan kendi yapay zeka hesabında çalışır; dosyan yalnız senin sohbetinde kalır. Harita: NASA Blue Marble, Natural Earth, GeoNames.</p>
+  </footer>
+</main>
+<script>
+function kopyala(alan, dugme, durum, tamam) {
+  var yazi = alan.value;
+  function oldu() { dugme.textContent = tamam; dugme.classList.add('oldu'); if (durum) durum.textContent = 'Şimdi Claude\'u açıp yapıştır.'; }
+  function elle() {
+    alan.closest('details').open = true;
+    alan.focus(); alan.select(); alan.setSelectionRange(0, yazi.length);
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) {}
+    if (ok) oldu(); else if (durum) durum.textContent = 'Kopyalanamadı. Yazı seçili, uzun basıp Kopyala de.';
+  }
+  if (navigator.clipboard && window.isSecureContext) {
+    navigator.clipboard.writeText(yazi).then(oldu, elle);
+  } else { elle(); }
+}
+document.getElementById('kopyala').onclick = function () {
+  kopyala(document.getElementById('metin'), this, document.getElementById('durum'), 'Kopyalandı');
+};
+var kurDugme = document.getElementById('kurkopyala');
+if (kurDugme) kurDugme.onclick = function () {
+  kopyala(document.getElementById('kur'), this, null, 'Kopyalandı');
+};
+</script>
+</body>
+</html>
